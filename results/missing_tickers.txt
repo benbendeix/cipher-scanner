@@ -1,4 +1,3 @@
-TCBI
 ECV.DE
 ROG.SW
 BITF
@@ -7,4 +6,5 @@ HONA
 Q
 VYLR
 SOLS
+TCBI
 EA

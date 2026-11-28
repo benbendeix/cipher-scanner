@@ -1211,6 +1211,7 @@ A2A.MI,A2A,Italien,FTSE MIB,,Versorger,Europa
 AMP.MI,Amplifon,Italien,FTSE MIB,,Gesundheit,Europa
 AVIO.MI,Avio,Italien,FTSE MIB,,Industrie & Defense,Europa
 AZM.MI,Azimut,Italien,FTSE MIB,,Finanzen,Europa
+BGN.MI,Banca Generali,Italien,FTSE MIB,,Finanzen,Europa
 BMED.MI,Banca Mediolanum,Italien,FTSE MIB,,Finanzen,Europa
 BMPS.MI,Banca Monte dei Paschi di Siena,Italien,FTSE MIB,,Finanzen,Europa
 BAMI.MI,Banco BPM,Italien,FTSE MIB,,Finanzen,Europa
@@ -1228,15 +1229,14 @@ HER.MI,Hera,Italien,FTSE MIB,,Versorger,Europa
 ISP.MI,Intesa Sanpaolo,Italien,FTSE MIB,E1 Banken,Finanzen,Europa
 INW.MI,INWIT,Italien,FTSE MIB,,Kommunikation & Medien,Europa
 IG.MI,Italgas,Italien,FTSE MIB,,Versorger,Europa
-IVG.MI,Iveco,Italien,FTSE MIB,,Industrie & Defense,Europa
 LDO.MI,Leonardo,Italien,FTSE MIB,D1 Defense,Industrie & Defense,Europa
 LTMC.MI,Lottomatica Group,Italien,FTSE MIB,,Konsum zyklisch,Europa
 MB.MI,Mediobanca,Italien,FTSE MIB,,Finanzen,Europa
 MONC.MI,Moncler,Italien,FTSE MIB,,Konsum zyklisch,Europa
 NEXI.MI,Nexi,Italien,FTSE MIB,,Industrie & Defense,Europa
+PIRC.MI,Pirelli & C.,Italien,FTSE MIB,,Konsum zyklisch,Europa
 PST.MI,Poste italiane,Italien,FTSE MIB,,Finanzen,Europa
 PRY.MI,Prysmian,Italien,FTSE MIB,,Industrie & Defense,Europa
-REC.MI,Recordati,Italien,FTSE MIB,,Gesundheit,Europa
 SPM.MI,Saipem,Italien,FTSE MIB,,Energie,Europa
 SRG.MI,Snam,Italien,FTSE MIB,,Energie,Europa
 STLAM.MI,Stellantis,Italien,FTSE MIB,,Konsum zyklisch,Europa
