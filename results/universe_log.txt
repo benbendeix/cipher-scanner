@@ -40,15 +40,15 @@ SMI                    20
 
 Branchen:
 sector
-Industrie & Defense        290
-Finanzen                   277
+Industrie & Defense        291
+Finanzen                   278
 Technologie                217
 Konsum zyklisch            202
-Gesundheit                 146
+Gesundheit                 145
 Rohstoffe & Materialien    130
 Energie                     87
 Immobilien                  85
-Versorger                   85
+Versorger                   84
 Konsum defensiv             83
 Kommunikation & Medien      76
 ETFs & Indizes              32

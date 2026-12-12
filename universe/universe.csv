@@ -6,7 +6,6 @@ ABBV,AbbVie,USA,S&P 500,F1 Pharma,Gesundheit,Nordamerika
 ACN,Accenture,USA,S&P 500,,Technologie,Nordamerika
 ADBE,Adobe Inc.,USA,S&P 500,A4 Software,Technologie,Nordamerika
 AMD,Advanced Micro Devices,USA,S&P 500,A1 Fabless,Technologie,Nordamerika
-AES,AES Corporation,USA,S&P 500,,Versorger,Nordamerika
 AFL,Aflac,USA,S&P 500,,Finanzen,Nordamerika
 A,Agilent Technologies,USA,S&P 500,,Gesundheit,Nordamerika
 APD,Air Products,USA,S&P 500,,Rohstoffe & Materialien,Nordamerika
@@ -61,7 +60,6 @@ BAX,Baxter International,USA,S&P 500,,Gesundheit,Nordamerika
 BDX,Becton Dickinson,USA,S&P 500,,Gesundheit,Nordamerika
 BRK-B,Berkshire Hathaway,USA,S&P 500,E3 Versicherer,Finanzen,Nordamerika
 BBY,Best Buy,USA,S&P 500,,Konsum zyklisch,Nordamerika
-TECH,Bio-Techne,USA,S&P 500,,Gesundheit,Nordamerika
 BIIB,Biogen,USA,S&P 500,,Gesundheit,Nordamerika
 BLK,BlackRock,USA,S&P 500,,Finanzen,Nordamerika
 BX,Blackstone Inc.,USA,S&P 500,,Finanzen,Nordamerika
@@ -393,6 +391,7 @@ RSG,Republic Services,USA,S&P 500,D6 Abfall & Wasser,Industrie & Defense,Nordame
 RMD,ResMed,USA,S&P 500,,Gesundheit,Nordamerika
 RVTY,Revvity,USA,S&P 500,,Gesundheit,Nordamerika
 HOOD,Robinhood Markets,USA,S&P 500,E2 Börsen & Payments,Finanzen,Nordamerika
+RKT,Rocket Companies,USA,S&P 500,,Finanzen,Nordamerika
 ROK,Rockwell Automation,USA,S&P 500,D3 Maschinenbau,Industrie & Defense,Nordamerika
 ROL,"Rollins, Inc.",USA,S&P 500,,Industrie & Defense,Nordamerika
 ROP,Roper Technologies,USA,S&P 500,,Technologie,Nordamerika
@@ -407,6 +406,7 @@ SLB,Schlumberger,USA,S&P 500,B2 Öl & Gas,Energie,Nordamerika
 STX,Seagate Technology,USA,S&P 500,,Technologie,Nordamerika
 SRE,Sempra,USA,S&P 500,,Versorger,Nordamerika
 NOW,ServiceNow,USA,S&P 500,A4 Software,Technologie,Nordamerika
+SN,SharkNinja,USA,S&P 500,,Konsum zyklisch,Nordamerika
 SHW,Sherwin-Williams,USA,S&P 500,,Rohstoffe & Materialien,Nordamerika
 SPG,Simon Property Group,USA,S&P 500,H1 REITs,Immobilien,Nordamerika
 SKYD,Skydance,USA,S&P 500,,Kommunikation & Medien,Nordamerika
@@ -532,7 +532,7 @@ ARMK,Aramark,USA,S&P 400,,Konsum zyklisch,Nordamerika
 ARW,Arrow Electronics,USA,S&P 400,,Technologie,Nordamerika
 ARWR,Arrowhead Pharmaceuticals,USA,S&P 400,,Gesundheit,Nordamerika
 ASB,Associated Bank,USA,S&P 400,,Finanzen,Nordamerika
-ASH,Ashland Global,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
+ASH,Ashland Inc.[2],USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
 ATI,ATI Inc.,USA,S&P 400,,Industrie & Defense,Nordamerika
 ATR,AptarGroup,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
 AVAV,AeroVironment,USA,S&P 400,D1 Defense,Industrie & Defense,Nordamerika
@@ -540,7 +540,7 @@ AVNT,Avient,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
 AVT,Avnet,USA,S&P 400,,Technologie,Nordamerika
 AVTR,Avantor,USA,S&P 400,,Gesundheit,Nordamerika
 AXTA,Axalta,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
-AYI,Acuity Brands,USA,S&P 400,,Industrie & Defense,Nordamerika
+AYI,Acuity Inc.[3],USA,S&P 400,,Industrie & Defense,Nordamerika
 BAH,Booz Allen Hamilton,USA,S&P 400,,Industrie & Defense,Nordamerika
 BBWI,"Bath & Body Works, Inc.",USA,S&P 400,,Konsum zyklisch,Nordamerika
 BC,Brunswick,USA,S&P 400,,Konsum zyklisch,Nordamerika
@@ -727,7 +727,7 @@ MANH,Manhattan Associates,USA,S&P 400,,Technologie,Nordamerika
 MAT,Mattel,USA,S&P 400,,Konsum zyklisch,Nordamerika
 MEDP,Medpace,USA,S&P 400,,Gesundheit,Nordamerika
 MIDD,Middleby,USA,S&P 400,,Industrie & Defense,Nordamerika
-MKSI,MKS Instruments,USA,S&P 400,,Technologie,Nordamerika
+MKSI,MKS Inc.[18],USA,S&P 400,,Technologie,Nordamerika
 MLI,Mueller Industries,USA,S&P 400,,Industrie & Defense,Nordamerika
 MMS,Maximus Inc.,USA,S&P 400,,Industrie & Defense,Nordamerika
 MOG-A,Moog Inc.,USA,S&P 400,,Industrie & Defense,Nordamerika
@@ -774,6 +774,7 @@ OVV,Ovintiv,USA,S&P 400,,Energie,Nordamerika
 OZK,Bank OZK,USA,S&P 400,,Finanzen,Nordamerika
 PAG,Penske Automotive Group,USA,S&P 400,,Konsum zyklisch,Nordamerika
 PATH,UiPath,USA,S&P 400,,Technologie,Nordamerika
+PAYC,Paycom,USA,S&P 400,,Industrie & Defense,Nordamerika
 PB,Prosperity Bancshares,USA,S&P 400,,Finanzen,Nordamerika
 PBF,PBF Energy,USA,S&P 400,,Energie,Nordamerika
 PCTY,Paylocity,USA,S&P 400,,Industrie & Defense,Nordamerika
@@ -801,6 +802,7 @@ RGA,Reinsurance Group of America,USA,S&P 400,,Finanzen,Nordamerika
 RGEN,Repligen,USA,S&P 400,,Gesundheit,Nordamerika
 RGLD,Royal Gold,USA,S&P 400,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
 RH,RH,USA,S&P 400,,Konsum zyklisch,Nordamerika
+RIG,Transocean,USA,S&P 400,,Energie,Nordamerika
 RLI,RLI Corp.,USA,S&P 400,,Finanzen,Nordamerika
 RMBS,Rambus,USA,S&P 400,,Technologie,Nordamerika
 RNR,RenaissanceRe,USA,S&P 400,,Finanzen,Nordamerika
@@ -830,7 +832,6 @@ SLGN,Silgan Holdings,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
 SLM,SLM Corp,USA,S&P 400,,Finanzen,Nordamerika
 SMG,Scotts Miracle-Gro Company,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
 SMTC,Semtech,USA,S&P 400,,Technologie,Nordamerika
-SN,SharkNinja,USA,S&P 400,,Konsum zyklisch,Nordamerika
 SNX,TD Synnex,USA,S&P 400,,Technologie,Nordamerika
 SOLS,Solstice Advanced Materials,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
 SON,Sonoco,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
@@ -845,7 +846,6 @@ STWD,Starwood Property Trust,USA,S&P 400,,Finanzen,Nordamerika
 SUI,Sun Communities,USA,S&P 400,,Immobilien,Nordamerika
 SWX,Southwest Gas Corp,USA,S&P 400,,Versorger,Nordamerika
 SYNA,Synaptics,USA,S&P 400,,Technologie,Nordamerika
-TCBI,Texas Capital Bancshares,USA,S&P 400,,Finanzen,Nordamerika
 TEX,Terex,USA,S&P 400,,Industrie & Defense,Nordamerika
 THC,Tenet Health,USA,S&P 400,,Gesundheit,Nordamerika
 THG,Hanover Insurance,USA,S&P 400,,Finanzen,Nordamerika
@@ -860,6 +860,7 @@ TRU,TransUnion,USA,S&P 400,,Industrie & Defense,Nordamerika
 TTC,Toro,USA,S&P 400,,Industrie & Defense,Nordamerika
 TTEK,Tetra Tech,USA,S&P 400,,Industrie & Defense,Nordamerika
 TTMI,TTM Technologies,USA,S&P 400,,Technologie,Nordamerika
+TXCP,Texas Capital Bancshares,USA,S&P 400,,Finanzen,Nordamerika
 TXNM,TXNM Energy,USA,S&P 400,,Versorger,Nordamerika
 TXRH,Texas Roadhouse,USA,S&P 400,,Konsum zyklisch,Nordamerika
 UBSI,United Bankshares,USA,S&P 400,,Finanzen,Nordamerika
@@ -870,7 +871,6 @@ UMBF,UMB Financial Corp.,USA,S&P 400,,Finanzen,Nordamerika
 UNM,Unum,USA,S&P 400,,Finanzen,Nordamerika
 USFD,US Foods,USA,S&P 400,,Konsum defensiv,Nordamerika
 UTHR,United Therapeutics,USA,S&P 400,,Gesundheit,Nordamerika
-VAL,Valaris,USA,S&P 400,,Energie,Nordamerika
 VC,Visteon,USA,S&P 400,,Konsum zyklisch,Nordamerika
 VFC,VF Corporation,USA,S&P 400,,Konsum zyklisch,Nordamerika
 VIAV,Viavi Solutions,USA,S&P 400,,Technologie,Nordamerika
