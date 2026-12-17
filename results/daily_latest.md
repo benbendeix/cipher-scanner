@@ -1,147 +1,159 @@
 # Cipher B · Daily-Check (536 Werte auf der Watchlist)
 
-Stand: 2026-12-16 · 77 bestätigte Signale (vollständig in der CSV)
+Stand: 2026-12-17 · 80 bestätigte Signale (vollständig in der CSV)
 
-## ✅ Bestätigt: Daily-Punkt in Richtung des Weekly-Punkts (33)
+## ✅ Bestätigt: Daily-Punkt in Richtung des Weekly-Punkts (49)
 | Ticker | Name | Daily | wt2 daily | Weekly (Datum) | Kurs |
 |---|---|---|---|---|---|
-| GEV | GE Vernova | 🟢 | -41.2 | 🟢 stark (2026-12-05) | 706.16 |
-| SQM | SQM | 🟢 | -37.86 | 🟢 stark (2026-12-05) | 47.79 |
-| JBL | Jabil | 🟢 | -31.7 | 🟢 stark (2026-12-05) | 237.56 |
-| AEIS | Advanced Energy | 🟢 | -20.07 | 🟢 stark (2026-11-28) | 208.54 |
-| STX | Seagate Technology | 🟢 | -15.42 | 🟢 stark (2026-12-05) | 510.69 |
-| NVT | nVent Electric plc | 🟢 | -12.8 | 🟢 stark (2026-12-05) | 109.31 |
-| CCO.TO | Cameco Corporation | 🟢 | -12.59 | 🟢 stark (2026-12-05) | 92.11 |
-| FR | First Industrial Realty Trus | 🟢 | -11.19 | 🟢 stark (2026-11-21) | 55.52 |
-| PLD | Prologis | 🟢 | -8.87 | 🟢 stark (2026-12-05) | 127.22 |
-| HXL | Hexcel | 🟢 | -7.98 | 🟢 stark (2026-12-05) | 77.73 |
-| MOS | Mosaic Company (The) | 🟢 | -1.75 | 🟢 (2026-12-05) | 20.84 |
-| 6723.T | Renesas | 🟢 | -1.54 | 🟢 stark (2026-12-05) | 2744.5 |
-| FLNC | Fluence | 🟢 | 7.83 | 🟢 stark (2026-11-28) | 5.39 |
-| RKLB | Rocket Lab | 🟢 | 19.96 | 🟢 (2026-12-05) | 57.02 |
-| INW.MI | INWIT | 🔴 stark | 77.48 | 🔴 stark (2026-11-21) | 7.69 |
-| DOL.TO | Dollarama Inc. | 🔴 | 45.12 | 🔴 stark (2026-12-12) | 222.96 |
-| BR | Broadridge Financial Solutio | 🔴 | 35.44 | 🔴 stark (2026-11-28) | 190.25 |
-| HAS | Hasbro | 🔴 | 34.05 | 🔴 stark (2026-11-21) | 116.12 |
-| KOTAKBANK.NS | Kotak Mahindra Bank | 🔴 | 32.14 | 🔴 stark (2026-12-05) | 516.2 |
-| HCA | HCA Healthcare | 🔴 | -3.59 | 🔴 stark (2026-11-21) | 470.28 |
-| GM | General Motors | 🔴 | -13.52 | 🔴 (2026-11-21) | 80.89 |
-| L.TO | Loblaw Companies Limited | 🔴 | -14.6 | 🔴 stark (2026-12-05) | 69.81 |
-| WTB.L | Whitbread | 🔴 | -18.06 | 🔴 stark (2026-11-28) | 2722.0 |
-| INTU | Intuit | 🔴 | -27.53 | 🔴 (2026-11-21) | 273.0 |
-| CTAS | Cintas | 🔴 | -27.56 | 🔴 stark (2026-11-21) | 216.53 |
-| KGF.L | Kingfisher plc | 🔴 | -34.17 | 🔴 stark (2026-11-28) | 364.8 |
-| TSCO | Tractor Supply | 🔴 | -45.07 | 🔴 stark (2026-12-12) | 34.3 |
-| NKE | Nike, Inc. | 🔴 | -47.25 | 🔴 (2026-11-21) | 33.8 |
-| FSLR | First Solar | 🔴 | -48.16 | 🔴 (2026-11-21) | 138.19 |
-| CART | Maplebear Inc. | 🔴 | -49.36 | 🔴 stark (2026-11-28) | 56.0 |
-| EBAY | eBay Inc. | 🔴 | -68.79 | 🔴 stark (2026-11-21) | 100.27 |
-| LULU | Lululemon Athletica | 🔴 | -70.88 | 🔴 (2026-12-05) | 90.46 |
-| UBER | Uber | 🔴 | -75.6 | 🔴 (2026-11-21) | 57.61 |
+| SMR | NuScale | 🟢 stark | -63.8 | 🟢 stark (2026-12-05) | 2.65 |
+| LRCX | Lam Research | 🟢 stark | -58.2 | 🟢 stark (2026-12-05) | 184.87 |
+| AMAT | Applied Materials | 🟢 stark | -57.57 | 🟢 stark (2026-12-12) | 304.9 |
+| ENPH | Enphase | 🟢 | -52.91 | 🟢 stark (2026-12-05) | 20.57 |
+| AMKR | Amkor Technology | 🟢 | -49.97 | 🟢 stark (2026-12-05) | 30.98 |
+| ONTO | Onto Innovation | 🟢 | -46.13 | 🟢 stark (2026-12-05) | 175.66 |
+| GFS | GlobalFoundries | 🟢 | -40.35 | 🟢 stark (2026-12-05) | 37.59 |
+| CAT | Caterpillar Inc. | 🟢 | -39.77 | 🟢 stark (2026-11-28) | 544.63 |
+| ON | ON Semiconductor | 🟢 | -37.84 | 🟢 (2026-12-05) | 64.65 |
+| GLW | Corning Inc. | 🟢 | -37.8 | 🟢 stark (2026-12-05) | 105.59 |
+| VRT | Vertiv | 🟢 | -37.08 | 🟢 stark (2026-12-05) | 181.13 |
+| STM | STMicro | 🟢 | -35.53 | 🟢 stark (2026-12-05) | 43.84 |
+| MCHP | Microchip Technology | 🟢 | -33.91 | 🟢 stark (2026-12-05) | 59.3 |
+| KLAC | KLA Corporation | 🟢 | -33.42 | 🟢 stark (2026-12-05) | 140.91 |
+| TTMI | TTM Technologies | 🟢 | -33.24 | 🟢 stark (2026-12-05) | 66.17 |
+| SOXX | Semis-ETF | 🟢 | -32.8 | 🟢 stark (2026-12-05) | 136.84 |
+| CIEN | Ciena | 🟢 | -31.08 | 🟢 stark (2026-12-05) | 279.42 |
+| SNDK | Sandisk | 🟢 | -27.3 | 🟢 stark (2026-12-05) | 92.01 |
+| IFX.DE | Infineon Technologies | 🟢 | -27.3 | 🟢 stark (2026-12-12) | 45.19 |
+| DOCN | DigitalOcean | 🟢 | -25.48 | 🟢 stark (2026-12-05) | 78.06 |
+| FIX | Comfort Systems USA | 🟢 | -22.51 | 🟢 stark (2026-11-28) | 1152.99 |
+| EME | Emcor | 🟢 | -21.06 | 🟢 stark (2026-12-05) | 653.24 |
+| ALGM | Allegro MicroSystems | 🟢 | -14.89 | 🟢 stark (2026-12-05) | 30.54 |
+| RDDT | Reddit | 🟢 | -10.24 | 🟢 stark (2026-11-28) | 97.84 |
+| OKTA | Okta, Inc. | 🟢 | -6.36 | 🟢 (2026-12-05) | 209.54 |
+| VST | Vistra Corp. | 🟢 | 7.88 | 🟢 stark (2026-12-05) | 130.27 |
+| NET | Cloudflare | 🟢 | 12.86 | 🟢 (2026-12-05) | 348.51 |
+| 7011.T | Mitsubishi Heavy | 🟢 | 21.18 | 🟢 stark (2026-12-05) | 3050.0 |
+| 2345.TW | Accton | 🟢 | 21.55 | 🟢 stark (2026-11-28) | 1700.0 |
+| 6506.T | Yaskawa | 🟢 | 22.15 | 🟢 stark (2026-12-05) | 3841.0 |
+| ANET | Arista Networks | 🟢 | 23.95 | 🟢 (2026-12-05) | 204.11 |
+| META | Meta Platforms | 🟢 | 51.64 | 🟢 (2026-12-05) | 677.91 |
+| ZIM | ZIM | 🟢 | 58.66 | 🟢 (2026-11-21) | 32.77 |
+| 051910.KS | LG Chem | 🟢 | 60.87 | 🟢 stark (2026-12-05) | 267500.0 |
+| GIVN.SW | Givaudan SA | 🔴 stark | 66.02 | 🔴 stark (2026-11-21) | 4257.0 |
+| WKL.AS | Wolters Kluwer | 🔴 stark | 65.94 | 🔴 stark (2026-11-21) | 94.44 |
+| TECHM.NS | Tech Mahindra | 🔴 stark | 53.21 | 🔴 stark (2026-11-21) | 945.0 |
+| CCL-B.TO | CCL Industries Inc. | 🔴 | 43.16 | 🔴 stark (2026-12-12) | 103.59 |
+| OLLI | Ollie's Bargain Outlet | 🔴 | 42.54 | 🔴 stark (2026-11-28) | 93.88 |
+| ULVR.L | Unilever | 🔴 | 37.55 | 🔴 stark (2026-11-21) | 5066.0 |
+| 7267.T | Honda | 🔴 | 24.46 | 🔴 stark (2026-11-21) | 1803.0 |
+| DG | Dollar General | 🔴 | 22.53 | 🔴 stark (2026-12-05) | 137.27 |
+| 5108.T | Bridgestone | 🔴 | 20.32 | 🔴 stark (2026-12-12) | 4338.0 |
+| TSCO.L | Tesco | 🔴 | -12.67 | 🔴 stark (2026-11-21) | 539.0 |
+| DSY.PA | Dassault Systèmes | 🔴 | -14.47 | 🔴 stark (2026-11-21) | 22.58 |
+| GDDY | GoDaddy | 🔴 | -22.11 | 🔴 stark (2026-11-21) | 101.61 |
+| 6758.T | Sony | 🔴 | -44.83 | 🔴 stark (2026-12-05) | 4020.0 |
+| MRU.TO | Metro Inc. | 🔴 | -53.83 | 🔴 stark (2026-11-28) | 93.24 |
+| MKS.L | Marks & Spencer | 🔴 | -56.66 | 🔴 stark (2026-11-28) | 421.3 |
 
-## 🟢 Stark grün – Kreuz im überverkauften Bereich (wt2 ≤ −53) (4)
+## 🟢 Stark grün – Kreuz im überverkauften Bereich (wt2 ≤ −53) (7)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
-| NNE | Nano Nuclear | B1 Nuklear | -69.08 | 6.56 | -5.7 | 1.0 | -61.3% | nein |
-| 0939.HK | China Construction Bank | Hongkong | -66.77 | 9.73 | 0.5 | 0.8 | -9.4% | ja |
-| MKS.L | Marks & Spencer | UK | -57.34 | 428.6 | 1.7 | 1.1 | -9.8% | ja |
-| DLR | Digital Realty | H1 REITs | -53.78 | 164.79 | 2.4 | 1.3 | -11.5% | nein |
+| GLXY | Galaxy Digital | I2 Krypto-Aktien | -67.92 | 9.02 | 2.6 | 0.8 | -61.7% | nein |
+| MS | Morgan Stanley | E1 Banken | -67.6 | 161.36 | 2.0 | 1.3 | -18.1% | nein |
+| SMR | NuScale | B1 Nuklear | -63.8 | 2.65 | -2.6 | 0.5 | -68.3% | nein |
+| QCOM | Qualcomm | A1 Fabless | -58.73 | 157.21 | 7.7 | 1.2 | -15.3% | nein |
+| LRCX | Lam Research | A1 Semis Equipment | -58.2 | 184.87 | 7.9 | 1.1 | -47.4% | nein |
+| GS | Goldman Sachs | E1 Banken | -57.85 | 792.94 | 2.5 | 1.0 | -15.6% | nein |
+| AMAT | Applied Materials | A1 Semis Equipment | -57.57 | 304.9 | 5.1 | 1.0 | -44.2% | nein |
 
 ## 🔴 Stark rot – Kreuz im überkauften Bereich (wt2 ≥ 53) (3)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
-| INW.MI | INWIT | Italien | 77.48 | 7.69 | -0.7 | 1.1 | -2.2% | ja |
-| 051910.KS | LG Chem | Korea | 60.48 | 255500.0 | -2.3 | 1.3 | -12.0% | nein |
-| AVAV | AeroVironment | D1 Defense | 53.73 | 127.53 | -2.1 | 0.7 | -13.6% | nein |
+| GIVN.SW | Givaudan SA | Schweiz | 66.02 | 4257.0 | -0.9 | 1.6 | -2.5% | ja |
+| WKL.AS | Wolters Kluwer | Niederlande | 65.94 | 94.44 | -0.8 | 1.0 | -2.4% | ja |
+| TECHM.NS | Tech Mahindra | Indien | 53.21 | 945.0 | -1.4 | 0.6 | -3.5% | ja |
 
-## ⭐ Marktlandkarte – normale grüne Punkte (10)
+## ⭐ Marktlandkarte – normale grüne Punkte (19)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
-| VWS.CO | Vestas | B3 Renewables | -45.15 | 156.6 | 2.0 | 0.8 | -25.7% | nein |
-| CEG | Constellation Energy | B1 AI-Power | -42.92 | 242.28 | 2.8 | 1.2 | -21.8% | nein |
-| GEV | GE Vernova | B1 Grid | -41.2 | 706.16 | 0.4 | 0.8 | -32.9% | nein |
-| SQM | SQM | C2 Industriemetalle | -37.86 | 47.79 | 0.7 | 0.9 | -28.8% | nein |
-| EQIX | Equinix | H1 REITs | -27.75 | 1020.18 | 4.3 | 0.9 | -5.5% | nein |
-| TSLA | Tesla, Inc. | A7 Robotik | -24.49 | 366.18 | 1.0 | 0.9 | -14.9% | nein |
-| PLD | Prologis | H1 REITs | -8.87 | 127.22 | 0.1 | 1.4 | -6.7% | nein |
-| MOS | Mosaic Company (The) | C3 Agrar & Chemie | -1.75 | 20.84 | -0.1 | 1.0 | -12.2% | nein |
-| FLNC | Fluence | B3 Renewables | 7.83 | 5.39 | 6.9 | 0.8 | -33.9% | nein |
-| RKLB | Rocket Lab | D2 Space | 19.96 | 57.02 | 0.2 | 1.3 | -27.2% | nein |
+| ENPH | Enphase | B3 Renewables | -52.91 | 20.57 | 4.5 | 0.7 | -40.0% | nein |
+| TXN | Texas Instruments | A1 Analog | -49.77 | 273.26 | 5.5 | 1.0 | -13.9% | ja |
+| GFS | GlobalFoundries | A1 Foundry | -40.35 | 37.59 | 4.6 | 1.5 | -26.9% | nein |
+| CAT | Caterpillar Inc. | D3 Maschinenbau | -39.77 | 544.63 | 3.1 | 1.2 | -37.9% | nein |
+| ON | ON Semiconductor | A1 Analog | -37.84 | 64.65 | 6.7 | 1.0 | -25.6% | nein |
+| VRT | Vertiv | A2 AI-Infra | -37.08 | 181.13 | 7.7 | 1.1 | -29.8% | nein |
+| STM | STMicro | A1 Analog | -35.53 | 43.84 | 9.7 | 1.5 | -26.1% | nein |
+| MCHP | Microchip Technology | A1 Analog | -33.91 | 59.3 | 4.5 | 1.0 | -28.2% | nein |
+| KLAC | KLA Corporation | A1 Semis Equipment | -33.42 | 140.91 | 6.2 | 0.9 | -32.1% | nein |
+| SOXX | Semis-ETF | ETF | -32.8 | 136.84 | 6.6 | 1.0 | -31.2% | nein |
+| CIEN | Ciena | A2 AI-Infra | -31.08 | 279.42 | 13.7 | 1.0 | -38.6% | nein |
+| IFX.DE | Infineon Technologies | A1 Analog | -27.3 | 45.19 | 1.2 | 0.9 | -30.2% | nein |
+| RDDT | Reddit | A6 Internet | -10.24 | 97.84 | 1.9 | 1.0 | -40.7% | nein |
+| OKTA | Okta, Inc. | A4 Cyber | -6.36 | 209.54 | 1.5 | 0.6 | -14.5% | ja |
+| VST | Vistra Corp. | B1 AI-Power | 7.88 | 130.27 | 0.7 | 1.1 | -22.8% | nein |
+| NET | Cloudflare | A4 Software | 12.86 | 348.51 | 1.4 | 0.8 | -10.4% | ja |
+| ANET | Arista Networks | A2 AI-Infra | 23.95 | 204.11 | 7.2 | 1.1 | -6.1% | ja |
+| META | Meta Platforms | A3 Mega-Cap | 51.64 | 677.91 | 3.1 | 0.9 | -12.1% | ja |
+| ZIM | ZIM | D4 Transport | 58.66 | 32.77 | 1.8 | 0.8 | -0.4% | ja |
 
-## ⭐ Marktlandkarte – normale rote Punkte (23)
+## ⭐ Marktlandkarte – normale rote Punkte (10)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
-| META | Meta Platforms | A3 Mega-Cap | 51.42 | 657.72 | -0.2 | 0.8 | -14.7% | ja |
-| MLM | Martin Marietta Materials | D5 Bau | 47.18 | 546.62 | -2.4 | 1.5 | -4.4% | nein |
-| ABNB | Airbnb | A6 Internet | 45.95 | 180.12 | -3.0 | 1.2 | -9.0% | ja |
-| AIR.PA | Airbus | D2 Aerospace | 26.7 | 200.1 | -0.2 | 1.0 | -6.0% | ja |
-| BKNG | Booking Holdings | G1 Konsum zyklisch | 24.3 | 146.51 | -3.2 | 1.4 | -15.9% | nein |
-| MTX.DE | MTU Aero Engines | D2 Aerospace | 23.27 | 340.7 | -1.4 | 1.3 | -10.1% | ja |
-| KWEB | China-Internet-ETF | ETF | 15.93 | 21.73 | -1.3 | 1.1 | -13.6% | nein |
-| DASH | DoorDash | A6 Internet | 13.88 | 167.88 | -2.6 | 0.6 | -15.7% | nein |
-| IBKR | Interactive Brokers | E2 Börsen & Payments | 8.65 | 75.14 | -3.6 | 1.1 | -18.2% | nein |
-| NFLX | Netflix | A6 Internet | 0.49 | 58.57 | -1.4 | 1.1 | -19.8% | nein |
-| SNAP | Snap | A6 Internet | -2.32 | 5.27 | -1.9 | 0.8 | -23.1% | nein |
-| HCA | HCA Healthcare | F4 Krankenversicherer | -3.59 | 470.28 | -1.9 | 0.8 | -9.8% | ja |
-| GM | General Motors | G1 Konsum zyklisch | -13.52 | 80.89 | -2.8 | 1.5 | -13.7% | nein |
-| TCEHY | Tencent | K1 China Tech | -13.57 | 43.44 | -2.0 | 0.9 | -20.9% | nein |
-| F | Ford Motor Company | G1 Konsum zyklisch | -23.93 | 11.37 | -1.8 | 1.0 | -11.6% | nein |
-| DAL | Delta Air Lines | D4 Transport | -25.67 | 80.37 | -1.7 | 1.2 | -13.1% | ja |
-| INTU | Intuit | A4 Software | -27.53 | 273.0 | -1.1 | 1.2 | -25.5% | nein |
-| BIDU | Baidu | K1 China Tech | -30.03 | 62.31 | -2.7 | 0.7 | -29.2% | nein |
-| NKE | Nike, Inc. | G1 Konsum zyklisch | -47.25 | 33.8 | -2.1 | 0.9 | -17.8% | nein |
-| FSLR | First Solar | B3 Renewables | -48.16 | 138.19 | -3.6 | 0.8 | -35.7% | nein |
-| ENPH | Enphase | B3 Renewables | -54.14 | 19.69 | -1.5 | 0.6 | -42.6% | nein |
-| LULU | Lululemon Athletica | G1 Konsum zyklisch | -70.88 | 90.46 | -3.3 | 0.8 | -21.2% | nein |
-| UBER | Uber | A6 Internet | -75.6 | 57.61 | -4.3 | 1.3 | -20.5% | nein |
+| DRS | Leonardo DRS | D1 Defense | 46.93 | 35.88 | -0.9 | 1.9 | -11.2% | nein |
+| SE | Sea | K1 China Tech | 39.69 | 71.19 | -2.8 | 0.6 | -28.8% | nein |
+| KTOS | Kratos Defense & Security So | D1 Defense | 26.23 | 31.53 | -3.0 | 0.9 | -28.6% | nein |
+| JD | JD.com | K1 China Tech | 24.76 | 26.26 | -1.1 | 0.9 | -10.5% | nein |
+| RKLB | Rocket Lab | D2 Space | 16.76 | 53.79 | -5.7 | 3.1 | -31.3% | nein |
+| MOS | Mosaic Company (The) | C3 Agrar & Chemie | -3.13 | 20.88 | 0.2 | 1.4 | -12.0% | nein |
+| PLD | Prologis | H1 REITs | -7.23 | 125.66 | -1.2 | 2.0 | -7.8% | nein |
+| HOT.DE | Hochtief | D5 Bau | -14.88 | 346.6 | -0.9 | 1.0 | -16.1% | nein |
+| MBLY | Mobileye | A7 Robotik | -28.09 | 4.42 | -0.7 | 0.8 | -42.3% | nein |
+| HYG | High-Yield-Anleihen | Kompass | -57.47 | 76.08 | 0.0 | 1.1 | -2.2% | nein |
 
-## 🟢 Grün normal – Top 20 (tiefster wt2) (18)
+## 🟢 Grün normal – Top 20 (tiefster wt2) (19)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
-| NEXI.MI | Nexi | Italien | -42.71 | 4.25 | 1.7 | 1.2 | -10.1% | ja |
-| 6758.T | Sony | Japan | -42.53 | 4151.0 | -0.6 | 0.8 | -9.0% | ja |
-| JBL | Jabil | USA | -31.7 | 237.56 | 1.8 | 2.0 | -25.7% | nein |
-| AEIS | Advanced Energy | USA | -20.07 | 208.54 | 0.6 | 0.8 | -32.6% | nein |
-| STX | Seagate Technology | USA | -15.42 | 510.69 | -2.9 | 1.0 | -43.4% | nein |
-| ROVI.MC | Laboratorios Rovi [es] | Spanien | -13.3 | 64.6 | 0.5 | 1.3 | -9.7% | ja |
-| NVT | nVent Electric plc | USA | -12.8 | 109.31 | -0.0 | 0.9 | -37.9% | nein |
-| CCO.TO | Cameco Corporation | Kanada | -12.59 | 92.11 | 0.3 | 1.4 | -31.5% | nein |
-| DSY.PA | Dassault Systèmes | Frankreich | -11.43 | 23.02 | 0.9 | 0.6 | -12.8% | ja |
-| FR | First Industrial Realty Trus | USA | -11.19 | 55.52 | 0.3 | 1.5 | -9.0% | nein |
-| HXL | Hexcel | USA | -7.98 | 77.73 | 0.4 | 1.4 | -16.5% | nein |
-| 6723.T | Renesas | Japan | -1.54 | 2744.5 | -1.5 | 1.1 | -32.2% | nein |
-| GKOS | Glaukos | USA | 19.88 | 261.39 | -0.0 | 0.7 | -5.4% | ja |
-| 5108.T | Bridgestone | Japan | 20.4 | 4389.0 | 0.1 | 0.8 | -1.7% | ja |
-| 7267.T | Honda | Japan | 25.49 | 1859.5 | 0.3 | 0.8 | -4.5% | ja |
-| ULVR.L | Unilever | UK | 41.65 | 5091.0 | -0.8 | 1.1 | -2.1% | ja |
-| TECHM.NS | Tech Mahindra | Indien | 55.61 | 958.35 | 1.0 | 1.6 | -2.1% | ja |
-| WKL.AS | Wolters Kluwer | Niederlande | 67.05 | 95.18 | 0.4 | 1.3 | -1.7% | ja |
+| AMKR | Amkor Technology | USA | -49.97 | 30.98 | 7.0 | 1.1 | -45.2% | nein |
+| CART | Maplebear Inc. | USA | -48.48 | 56.81 | 1.4 | 1.0 | -8.4% | ja |
+| ONTO | Onto Innovation | USA | -46.13 | 175.66 | 6.4 | 1.2 | -46.8% | nein |
+| GLW | Corning Inc. | USA | -37.8 | 105.59 | 6.5 | 1.2 | -38.1% | nein |
+| TTMI | TTM Technologies | USA | -33.24 | 66.17 | 12.0 | 0.9 | -52.0% | nein |
+| CRL | Charles River Laboratories | USA | -29.64 | 338.76 | 5.5 | 0.9 | -10.8% | ja |
+| SNDK | Sandisk | USA | -27.3 | 92.01 | 11.9 | 0.9 | -57.8% | nein |
+| DOCN | DigitalOcean | USA | -25.48 | 78.06 | 5.3 | 1.1 | -45.5% | nein |
+| FIX | Comfort Systems USA | USA | -22.51 | 1152.99 | 4.4 | 1.1 | -37.2% | nein |
+| EME | Emcor | USA | -21.06 | 653.24 | 2.4 | 1.1 | -21.7% | nein |
+| ALGM | Allegro MicroSystems | USA | -14.89 | 30.54 | 9.7 | 1.0 | -23.1% | nein |
+| A | Agilent Technologies | USA | -9.17 | 183.41 | 4.5 | 1.1 | -3.0% | ja |
+| WAT | Waters Corporation | USA | -5.69 | 480.32 | 4.3 | 0.9 | -2.4% | ja |
+| NST.AX | Northern Star | Australien | -5.18 | 24.64 | 1.5 | 0.7 | -8.7% | ja |
+| HUM | Humana | USA | -4.28 | 425.89 | 2.1 | 1.0 | -8.0% | ja |
+| 7011.T | Mitsubishi Heavy | Japan | 21.18 | 3050.0 | 0.7 | 0.8 | -22.6% | nein |
+| 2345.TW | Accton | Taiwan | 21.55 | 1700.0 | 7.3 | 1.1 | -20.7% | nein |
+| 6506.T | Yaskawa | Japan | 22.15 | 3841.0 | 3.4 | 1.3 | -23.5% | nein |
+| 051910.KS | LG Chem | Korea | 60.87 | 267500.0 | 4.7 | 1.6 | -7.9% | nein |
 
-## 🔴 Rot normal – Top 20 (höchster wt2) (19)
+## 🔴 Rot normal – Top 20 (höchster wt2) (22)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
-| 7013.T | IHI | Japan | 46.61 | 2522.5 | -3.0 | 1.1 | -10.0% | nein |
-| DOL.TO | Dollarama Inc. | Kanada | 45.12 | 222.96 | -1.9 | 1.4 | -4.3% | ja |
-| BR | Broadridge Financial Solutio | USA | 35.44 | 190.25 | -1.8 | 1.1 | -4.8% | ja |
-| HAS | Hasbro | USA | 34.05 | 116.12 | -1.4 | 1.1 | -6.8% | ja |
-| KOTAKBANK.NS | Kotak Mahindra Bank | Indien | 32.14 | 516.2 | -1.2 | 0.7 | -3.9% | ja |
-| 7012.T | Kawasaki Heavy | Japan | 21.72 | 1766.5 | -1.4 | 0.6 | -28.0% | nein |
-| 2345.TW | Accton | Taiwan | 19.92 | 1585.0 | -4.2 | 0.6 | -26.1% | nein |
-| GNTX | Gentex | USA | 10.3 | 19.16 | -2.6 | 1.0 | -14.0% | nein |
-| FCFS | FirstCash | USA | 2.08 | 175.34 | -1.0 | 0.7 | -20.2% | nein |
-| L.TO | Loblaw Companies Limited | Kanada | -14.6 | 69.81 | -1.7 | 0.8 | -5.2% | ja |
-| WTB.L | Whitbread | UK | -18.06 | 2722.0 | -1.7 | 0.5 | -6.5% | ja |
-| CTAS | Cintas | USA | -27.56 | 216.53 | -1.8 | 1.1 | -7.3% | ja |
-| 9988.HK | Alibaba Group | Hongkong | -29.02 | 83.75 | -1.7 | 0.4 | -26.0% | nein |
-| KGF.L | Kingfisher plc | UK | -34.17 | 364.8 | -0.0 | 1.2 | -7.4% | ja |
-| GIL.TO | Gildan Activewear Inc. | Kanada | -38.77 | 46.86 | -2.9 | 1.1 | -23.3% | nein |
-| 1928.HK | Sands China | Hongkong | -39.74 | 9.91 | -1.7 | 0.4 | -16.3% | nein |
-| TSCO | Tractor Supply | USA | -45.07 | 34.3 | -2.7 | 0.6 | -15.4% | nein |
-| CART | Maplebear Inc. | USA | -49.36 | 56.0 | -0.8 | 0.9 | -9.7% | ja |
-| EBAY | eBay Inc. | USA | -68.79 | 100.27 | -3.2 | 0.7 | -21.5% | nein |
+| CCL-B.TO | CCL Industries Inc. | Kanada | 43.16 | 103.59 | -0.9 | 0.8 | -5.5% | ja |
+| OLLI | Ollie's Bargain Outlet | USA | 42.54 | 93.88 | -2.8 | 0.9 | -7.1% | ja |
+| AAF.L | Airtel Africa | UK | 40.6 | 281.6 | -0.4 | 0.8 | -11.6% | nein |
+| ULVR.L | Unilever | UK | 37.55 | 5066.0 | -0.5 | 0.6 | -2.6% | ja |
+| 7267.T | Honda | Japan | 24.46 | 1803.0 | -3.0 | 1.0 | -7.4% | ja |
+| DG | Dollar General | USA | 22.53 | 137.27 | 0.1 | 0.7 | -5.1% | ja |
+| 5108.T | Bridgestone | Japan | 20.32 | 4338.0 | -1.2 | 1.2 | -2.8% | ja |
+| 0960.HK | Longfor Properties | Hongkong | 18.76 | 3.63 | -2.9 | 0.3 | -34.6% | nein |
+| NLY | Annaly Capital Management | USA | 3.57 | 17.04 | -2.3 | 0.8 | -11.8% | nein |
+| TMPV.NS | Tata Motors Passenger Vehicl | Indien | -11.44 | 257.45 | -1.6 | 0.6 | -14.7% | nein |
+| TSCO.L | Tesco | UK | -12.67 | 539.0 | -1.2 | 0.8 | -13.4% | ja |
+| AGNC | AGNC Investment | USA | -13.59 | 7.63 | -2.8 | 1.1 | -15.8% | nein |
+| DSY.PA | Dassault Systèmes | Frankreich | -14.47 | 22.58 | -1.9 | 0.5 | -14.4% | ja |
+| ACS.MC | ACS | Spanien | -15.01 | 83.75 | -1.4 | 1.1 | -12.9% | nein |
+| 0700.HK | Tencent Holdings Limited | Hongkong | -15.47 | 342.4 | -0.9 | 0.6 | -20.6% | nein |
+| GDDY | GoDaddy | USA | -22.11 | 101.61 | 1.2 | 0.7 | -17.6% | ja |
+| HLE.DE | Hella | Deutschland | -23.21 | 63.6 | -3.8 | 4.4 | -11.3% | nein |
+| 9888.HK | Baidu | Hongkong | -27.34 | 61.3 | -2.7 | 0.6 | -29.2% | nein |
+| 0881.HK | Zhongsheng Group | Hongkong | -39.0 | 1.47 | -2.3 | 0.8 | -44.6% | nein |
+| 6758.T | Sony | Japan | -44.83 | 4020.0 | -3.2 | 0.9 | -11.9% | ja |
 
-<details><summary>1 Ticker ohne Daten</summary>
-
-GDDY
-
-</details>
