@@ -860,7 +860,7 @@ TRU,TransUnion,USA,S&P 400,,Industrie & Defense,Nordamerika
 TTC,Toro,USA,S&P 400,,Industrie & Defense,Nordamerika
 TTEK,Tetra Tech,USA,S&P 400,,Industrie & Defense,Nordamerika
 TTMI,TTM Technologies,USA,S&P 400,,Technologie,Nordamerika
-TXCP,Texas Capital Bancshares,USA,S&P 400,,Finanzen,Nordamerika
+TXCP,Texas Capital Bancshares[35],USA,S&P 400,,Finanzen,Nordamerika
 TXNM,TXNM Energy,USA,S&P 400,,Versorger,Nordamerika
 TXRH,Texas Roadhouse,USA,S&P 400,,Konsum zyklisch,Nordamerika
 UBSI,United Bankshares,USA,S&P 400,,Finanzen,Nordamerika
@@ -993,6 +993,7 @@ III.L,3i,UK,FTSE 100,,Finanzen,Europa
 ABDN.L,Aberdeen Group,UK,FTSE 100,,Finanzen,Europa
 ADM.L,Admiral Group,UK,FTSE 100,,Finanzen,Europa
 AAF.L,Airtel Africa,UK,FTSE 100,,Kommunikation & Medien,Europa
+AMC.L,Airtel Mobile Commerce,UK,FTSE 100,,Finanzen,Europa
 ALW.L,Alliance Witan,UK,FTSE 100,,Finanzen,Europa
 AAL.L,Anglo American plc,UK,FTSE 100,,Rohstoffe & Materialien,Europa
 ANTO.L,Antofagasta plc,UK,FTSE 100,,Rohstoffe & Materialien,Europa
@@ -1035,7 +1036,6 @@ HSX.L,Hiscox,UK,FTSE 100,,Finanzen,Europa
 HWDN.L,Howdens Joinery,UK,FTSE 100,,Konsum zyklisch,Europa
 HSBA.L,HSBC,UK,FTSE 100,,Finanzen,Europa
 ICG.L,ICG,UK,FTSE 100,,Finanzen,Europa
-IGG.L,IG Group,UK,FTSE 100,,Finanzen,Europa
 IHG.L,IHG Hotels & Resorts,UK,FTSE 100,,Konsum zyklisch,Europa
 IMI.L,IMI,UK,FTSE 100,,Technologie,Europa
 IMB.L,Imperial Brands,UK,FTSE 100,,Konsum defensiv,Europa
