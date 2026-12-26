@@ -1,16 +1,18 @@
-# Cipher B · Daily-Check (557 Werte auf der Watchlist)
+# Cipher B · Daily-Check (552 Werte auf der Watchlist)
 
-Stand: 2026-12-25 · 56 bestätigte Signale (vollständig in der CSV)
+Stand: 2026-12-26 · 59 bestätigte Signale (vollständig in der CSV)
 
-## ✅ Bestätigt: Daily-Punkt in Richtung des Weekly-Punkts (27)
+## ✅ Bestätigt: Daily-Punkt in Richtung des Weekly-Punkts (28)
 | Ticker | Name | Daily | wt2 daily | Weekly (Datum) | Kurs |
 |---|---|---|---|---|---|
 | WLK | Westlake Corporation | 🟢 stark | -58.48 | 🟢 stark (2026-12-05) | 56.43 |
 | SI=F | Silber | 🟢 | -46.94 | 🟢 stark (2026-12-05) | 42.42 |
 | GC=F | Gold | 🟢 | -45.94 | 🟢 stark (2026-12-05) | 3646.7 |
+| CTVA | Corteva | 🟢 | -42.0 | 🟢 stark (2026-12-26) | 7.73 |
 | APLD | Applied Digital | 🟢 | -37.62 | 🟢 stark (2026-12-05) | 11.76 |
 | SMR | NuScale | 🟢 | -33.79 | 🟢 stark (2026-12-05) | 3.03 |
 | CDE | Coeur Mining | 🟢 | -29.44 | 🟢 stark (2026-12-05) | 12.45 |
+| EEM | EM-ETF | 🟢 | -28.29 | 🟢 stark (2026-12-26) | 57.11 |
 | GLXY | Galaxy Digital | 🟢 | -25.27 | 🟢 stark (2026-12-19) | 10.7 |
 | IREN | IREN | 🟢 | -23.65 | 🟢 stark (2026-12-05) | 13.74 |
 | CRDO | Credo | 🟢 | -19.71 | 🟢 stark (2026-12-19) | 94.15 |
@@ -30,29 +32,31 @@ Stand: 2026-12-25 · 56 bestätigte Signale (vollständig in der CSV)
 | ANET | Arista Networks | 🟢 | 74.89 | 🟢 (2026-12-05) | 234.54 |
 | DG | Dollar General | 🔴 | 44.47 | 🔴 stark (2026-12-05) | 139.51 |
 | KD | Kyndryl | 🔴 | 23.17 | 🔴 stark (2026-12-19) | 17.11 |
-| VTRS | Viatris | 🔴 | -11.91 | 🔴 stark (2026-11-28) | 19.58 |
 | IHG.L | IHG Hotels & Resorts | 🔴 | -34.79 | 🔴 stark (2026-12-19) | 171.95 |
 
-## 🟢 Stark grün – Kreuz im überverkauften Bereich (wt2 ≤ −53) (5)
+## 🟢 Stark grün – Kreuz im überverkauften Bereich (wt2 ≤ −53) (4)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
-| KGF.L | Kingfisher plc | UK | -71.85 | 352.0 | 0.1 | 0.1 | -10.6% | ja |
 | EVN.VI | EVN | Österreich | -68.5 | 28.05 | -0.2 | 0.7 | -11.8% | nein |
 | PVH | PVH Corp. | USA | -61.85 | 88.75 | -0.3 | 0.3 | -11.8% | ja |
 | WLK | Westlake Corporation | USA | -58.48 | 56.43 | 2.2 | 0.4 | -21.4% | nein |
 | CHE | Chemed Corp. | USA | -55.73 | 503.35 | 0.3 | 0.5 | -11.2% | ja |
 
-## 🔴 Stark rot – Kreuz im überkauften Bereich (wt2 ≥ 53) (2)
+## 🔴 Stark rot – Kreuz im überkauften Bereich (wt2 ≥ 53) (5)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
+| 6506.T | Yaskawa | Japan | 77.59 | 4374.0 | -3.7 | 1.4 | -12.8% | nein |
+| 7011.T | Mitsubishi Heavy | Japan | 76.43 | 3383.0 | -2.0 | 0.5 | -11.0% | nein |
 | PLTR | Palantir Technologies | D1 Defense | 72.03 | 208.16 | 0.2 | 0.4 | -1.3% | ja |
+| 6954.T | Fanuc | A7 Robotik | 69.91 | 6118.0 | -1.8 | 0.8 | -3.3% | nein |
 | AIXA.DE | Aixtron | Deutschland | 54.19 | 30.12 | -0.1 | 0.5 | -16.1% | nein |
 
-## ⭐ Marktlandkarte – normale grüne Punkte (18)
+## ⭐ Marktlandkarte – normale grüne Punkte (19)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
 | SI=F | Silber | C1 Edelmetalle | -46.94 | 42.42 | 2.3 | – | -28.3% | nein |
 | GC=F | Gold | C1 Edelmetalle | -45.94 | 3646.7 | 0.8 | 0.7 | -13.7% | nein |
+| CTVA | Corteva | C3 Agrar & Chemie | -42.0 | 7.73 | 0.8 | 0.3 | -43.2% | nein |
 | APLD | Applied Digital | A2 Miner-Pivot | -37.62 | 11.76 | 1.6 | 0.5 | -48.0% | nein |
 | SMR | NuScale | B1 Nuklear | -33.79 | 3.03 | 5.9 | 0.7 | -54.2% | nein |
 | EEM | EM-ETF | K2 EM | -28.29 | 57.11 | 0.3 | 0.4 | -13.2% | nein |
@@ -77,11 +81,11 @@ Stand: 2026-12-25 · 56 bestätigte Signale (vollständig in der CSV)
 | ARM | Arm | A1 Fabless | 34.21 | 184.79 | -1.5 | 0.3 | -29.0% | nein |
 | ASTS | AST SpaceMobile | D2 Space | 14.32 | 27.83 | -2.6 | 0.5 | -43.0% | nein |
 
-## 🟢 Grün normal – Top 20 (tiefster wt2) (20)
+## 🟢 Grün normal – Top 20 (tiefster wt2) (21)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
-| BBY | Best Buy | USA | -51.75 | 92.65 | 0.2 | 0.4 | -13.8% | ja |
 | SVT.L | Severn Trent | UK | -51.75 | 3224.0 | 1.1 | 0.2 | -5.1% | ja |
+| BBY | Best Buy | USA | -51.75 | 92.65 | 0.2 | 0.4 | -13.8% | ja |
 | UU.L | United Utilities | UK | -48.62 | 1525.0 | 0.3 | 0.1 | -7.0% | ja |
 | EL | Estée Lauder Companies (The) | USA | -45.89 | 104.07 | -0.8 | 0.2 | -12.2% | ja |
 | HEN3.DE | Henkel | Deutschland | -44.7 | 86.56 | 0.7 | 0.5 | -4.8% | ja |
@@ -98,23 +102,17 @@ Stand: 2026-12-25 · 56 bestätigte Signale (vollständig in der CSV)
 | DLTR | Dollar Tree | USA | 9.62 | 147.31 | -0.5 | 0.3 | -6.2% | ja |
 | DOCN | DigitalOcean | USA | 25.81 | 82.82 | 1.0 | 0.2 | -38.1% | nein |
 | A | Agilent Technologies | USA | 30.86 | 185.35 | 0.8 | 0.3 | -1.9% | ja |
+| BIIB | Biogen | USA | 41.38 | 304.43 | 1.3 | 0.2 | -2.1% | ja |
 | STX | Seagate Technology | USA | 44.02 | 601.03 | -0.8 | 0.4 | -20.1% | nein |
-| NVT | nVent Electric plc | USA | 48.26 | 121.56 | 0.1 | 0.3 | -25.6% | nein |
 
-## 🔴 Rot normal – Top 20 (höchster wt2) (8)
+## 🔴 Rot normal – Top 20 (höchster wt2) (7)
 | Ticker | Name | Region/Cluster | wt2 | Kurs | Δ% | Vol× | vs 52W-Hoch | >MA200 |
 |---|---|---|---|---|---|---|---|---|
 | DG | Dollar General | USA | 44.47 | 139.51 | -0.8 | 0.3 | -3.5% | ja |
 | 0285.HK | BYD Electronics | Hongkong | 24.64 | 18.26 | 1.3 | – | -21.8% | nein |
 | KD | Kyndryl | USA | 23.17 | 17.11 | 2.0 | 0.4 | -6.5% | ja |
 | 2308.TW | Delta Electronics | Taiwan | -6.44 | 1035.0 | 4.5 | 0.6 | -44.2% | nein |
-| WAF.DE | Siltronic | Deutschland | -9.98 | 49.34 | -0.9 | 0.4 | -34.2% | nein |
-| VTRS | Viatris | USA | -11.91 | 19.58 | 0.3 | 0.3 | -7.6% | ja |
+| 6752.T | Panasonic | Japan | -15.87 | 2903.5 | -1.3 | 0.3 | -35.6% | nein |
 | IHG.L | IHG Hotels & Resorts | UK | -34.79 | 171.95 | -0.1 | 0.2 | -7.3% | ja |
 | 1928.HK | Sands China | Hongkong | -60.7 | 9.59 | -0.1 | – | -19.0% | nein |
 
-<details><summary>1 Ticker ohne Daten</summary>
-
-R3NK.DE
-
-</details>

@@ -1,89 +1,12 @@
 ticker,weekly_dot,weekly_strength,weekly_date,name,region,cluster,sector,continent
-RDDT,green,stark,2026-11-28,Reddit,USA,A6 Internet,Kommunikation & Medien,Nordamerika
-OLLI,red,stark,2026-11-28,Ollie's Bargain Outlet,USA,,Konsum zyklisch,Nordamerika
-MRU.TO,red,stark,2026-11-28,Metro Inc.,Kanada,,Konsum defensiv,Nordamerika
-SWK,red,stark,2026-11-28,Stanley Black & Decker,USA,,Industrie & Defense,Nordamerika
-BSY,red,stark,2026-11-28,Bentley Systems,USA,,Technologie,Nordamerika
-CART,red,stark,2026-11-28,Maplebear Inc.,USA,,Konsum defensiv,Nordamerika
-MDT,red,stark,2026-11-28,Medtronic,USA,F3 Medtech,Gesundheit,Nordamerika
-THG,red,stark,2026-11-28,Hanover Insurance,USA,,Finanzen,Nordamerika
-WTB.L,red,stark,2026-11-28,Whitbread,UK,,Konsum zyklisch,Europa
-ROVI.MC,red,stark,2026-11-28,Laboratorios Rovi [es],Spanien,,Gesundheit,Europa
-RSG,red,stark,2026-11-28,Republic Services,USA,D6 Abfall & Wasser,Industrie & Defense,Nordamerika
-MORN,red,stark,2026-11-28,"Morningstar, Inc.",USA,,Finanzen,Nordamerika
-0939.HK,red,stark,2026-11-28,China Construction Bank,Hongkong,,Finanzen,Asien-Pazifik
-KR,red,stark,2026-11-28,Kroger,USA,,Konsum defensiv,Nordamerika
-SHB-A.ST,red,stark,2026-11-28,Handelsbanken A,Schweden,,Finanzen,Europa
-MKS.L,red,stark,2026-11-28,Marks & Spencer,UK,,Konsum defensiv,Europa
-ALLE,red,stark,2026-11-28,Allegion,USA,,Industrie & Defense,Nordamerika
-KGF.L,red,stark,2026-11-28,Kingfisher plc,UK,,Konsum zyklisch,Europa
-GRF.MC,red,stark,2026-11-28,Grifols,Spanien,,Gesundheit,Europa
-MUV2.DE,red,stark,2026-11-28,Munich Re,Deutschland,E3 Versicherer,Finanzen,Europa
-TYL,red,stark,2026-11-28,Tyler Technologies,USA,,Technologie,Nordamerika
-J,red,stark,2026-11-28,Jacobs Solutions,USA,,Industrie & Defense,Nordamerika
-1398.HK,red,stark,2026-11-28,Industrial and Commercial Bank of China,Hongkong,,Finanzen,Asien-Pazifik
-0003.HK,red,stark,2026-11-28,Hong Kong and China Gas Company Limited,Hongkong,,Versorger,Asien-Pazifik
-DBK.DE,red,normal,2026-11-28,Deutsche Bank,Deutschland,E1 Banken,Finanzen,Europa
-1810.HK,red,normal,2026-11-28,Xiaomi,Hongkong,K1 China Tech,Technologie,Asien-Pazifik
-JNJ,red,normal,2026-11-28,Johnson & Johnson,USA,F1 Pharma,Gesundheit,Nordamerika
-BR,red,stark,2026-11-28,Broadridge Financial Solutions,USA,,Industrie & Defense,Nordamerika
-SJM,red,stark,2026-11-28,J.M. Smucker Company (The),USA,,Konsum defensiv,Nordamerika
-ROP.SW,red,stark,2026-11-28,Roche Holding AG,Schweiz,,Gesundheit,Europa
-KO,red,stark,2026-11-28,Coca-Cola Company (The),USA,G2 Staples,Konsum defensiv,Nordamerika
-3988.HK,red,stark,2026-11-28,Bank of China Ltd,Hongkong,,Finanzen,Asien-Pazifik
-LH,red,stark,2026-11-28,Labcorp,USA,,Gesundheit,Nordamerika
-NLY,green,stark,2026-11-28,Annaly Capital Management,USA,,Finanzen,Nordamerika
-R3NK.DE,green,stark,2026-11-28,Renk,Deutschland,D1 Defense,Industrie & Defense,Europa
-SLM,green,stark,2026-11-28,SLM Corp,USA,,Finanzen,Nordamerika
-AEIS,green,stark,2026-11-28,Advanced Energy,USA,,Technologie,Nordamerika
-MLI,green,stark,2026-11-28,Mueller Industries,USA,,Industrie & Defense,Nordamerika
-CYTK,green,stark,2026-11-28,Cytokinetics,USA,,Gesundheit,Nordamerika
-7013.T,green,stark,2026-11-28,IHI,Japan,,Industrie & Defense,Asien-Pazifik
-AGNC,green,stark,2026-11-28,AGNC Investment,USA,,Finanzen,Nordamerika
-STRL,green,stark,2026-11-28,Sterling Infrastructure,USA,,Industrie & Defense,Nordamerika
-WDC,green,stark,2026-11-28,Western Digital,USA,,Technologie,Nordamerika
-2345.TW,green,stark,2026-11-28,Accton,Taiwan,,Kommunikation & Medien,Asien-Pazifik
-000270.KS,green,stark,2026-11-28,Kia,Korea,,Konsum zyklisch,Asien-Pazifik
-WAF.DE,green,stark,2026-11-28,Siltronic,Deutschland,,Technologie,Europa
-GIL.TO,green,stark,2026-11-28,Gildan Activewear Inc.,Kanada,,Konsum zyklisch,Nordamerika
-FIX,green,stark,2026-11-28,Comfort Systems USA,USA,,Industrie & Defense,Nordamerika
-SFM,green,stark,2026-11-28,Sprouts Farmers Market,USA,,Konsum defensiv,Nordamerika
-BWA,green,stark,2026-11-28,BorgWarner,USA,,Konsum zyklisch,Nordamerika
-GNTX,green,stark,2026-11-28,Gentex,USA,,Konsum zyklisch,Nordamerika
-IESC,green,stark,2026-11-28,IES Holdings,USA,,Industrie & Defense,Nordamerika
-012450.KS,green,stark,2026-11-28,Hanwha Aerospace,Korea,,Industrie & Defense,Asien-Pazifik
-CAT,green,stark,2026-11-28,Caterpillar Inc.,USA,D3 Maschinenbau,Industrie & Defense,Nordamerika
-005380.KS,green,stark,2026-11-28,Hyundai Motor,Korea,,Konsum zyklisch,Asien-Pazifik
-CA.PA,green,stark,2026-11-28,Carrefour,Frankreich,,Konsum defensiv,Europa
-VMI,green,stark,2026-11-28,Valmont Industries,USA,,Industrie & Defense,Nordamerika
-LLY,red,stark,2026-11-28,Lilly (Eli),USA,F1 Pharma,Gesundheit,Nordamerika
-COHR,green,stark,2026-11-28,Coherent Corp.,USA,A2 AI-Infra,Technologie,Nordamerika
-1038.HK,red,stark,2026-11-28,Cheung Kong Infrastructure Holdings Limited,Hongkong,,Versorger,Asien-Pazifik
-BDX,red,stark,2026-11-28,Becton Dickinson,USA,,Gesundheit,Nordamerika
-MCK,red,stark,2026-11-28,McKesson,USA,,Gesundheit,Nordamerika
-VTRS,red,stark,2026-11-28,Viatris,USA,,Gesundheit,Nordamerika
-VLTO,red,stark,2026-11-28,Veralto,USA,,Industrie & Defense,Nordamerika
-BRK-B,red,stark,2026-11-28,Berkshire Hathaway,USA,E3 Versicherer,Finanzen,Nordamerika
-RBLX,green,normal,2026-11-28,Roblox,USA,A6 Gaming,Kommunikation & Medien,Nordamerika
-ZS,green,normal,2026-11-28,Zscaler,USA,A4 Cyber,Technologie,Nordamerika
-MLM,green,normal,2026-11-28,Martin Marietta Materials,USA,D5 Bau,Industrie & Defense,Nordamerika
-CBT,green,stark,2026-11-28,Cabot Corp,USA,,Rohstoffe & Materialien,Nordamerika
-FLNC,green,stark,2026-11-28,Fluence,USA,B3 Renewables,Energie,Nordamerika
-AXON,green,stark,2026-11-28,Axon Enterprise,USA,,Industrie & Defense,Nordamerika
-ALLY,green,stark,2026-11-28,Ally Financial,USA,,Finanzen,Nordamerika
-AM,green,stark,2026-11-28,Antero Midstream,USA,,Energie,Nordamerika
-F,green,stark,2026-11-28,Ford Motor Company,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
-HO.PA,green,normal,2026-11-28,Thales,Frankreich,D1 Defense,Industrie & Defense,Europa
-XBI,green,normal,2026-11-28,Biotech-ETF,USA,F2 Biotech,ETFs & Indizes,Nordamerika
-LDO.MI,green,normal,2026-11-28,Leonardo,Italien,D1 Defense,Industrie & Defense,Europa
 BHP.AX,green,stark,2026-12-05,BHP,Australien,,Rohstoffe & Materialien,Asien-Pazifik
 ONTO,green,stark,2026-12-05,Onto Innovation,USA,,Technologie,Nordamerika
-BOL.ST,green,stark,2026-12-05,Boliden,Schweden,,Rohstoffe & Materialien,Europa
 SITM,green,stark,2026-12-05,SiTime,USA,,Technologie,Nordamerika
 SANM,green,stark,2026-12-05,Sanmina Corporation,USA,,Technologie,Nordamerika
 RKLB,green,normal,2026-12-05,Rocket Lab,USA,D2 Space,Industrie & Defense,Nordamerika
 LUNR,green,normal,2026-12-05,Intuitive Machines,USA,D2 Space,Industrie & Defense,Nordamerika
 ON,green,normal,2026-12-05,ON Semiconductor,USA,A1 Analog,Technologie,Nordamerika
+DASH,green,normal,2026-12-05,DoorDash,USA,A6 Internet,Kommunikation & Medien,Nordamerika
 IMPUY,green,normal,2026-12-05,Impala,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
 ARQQ,green,normal,2026-12-05,Arqit,USA,A5 Quantum,Technologie,Nordamerika
 PH,green,normal,2026-12-05,Parker Hannifin,USA,D3 Maschinenbau,Industrie & Defense,Nordamerika
@@ -91,16 +14,14 @@ ITA,green,normal,2026-12-05,Defense-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 BMW.DE,green,normal,2026-12-05,BMW,Deutschland,G1 Konsum zyklisch,Konsum zyklisch,Europa
 PINS,green,normal,2026-12-05,Pinterest,USA,A6 Internet,Kommunikation & Medien,Nordamerika
 BA.L,green,normal,2026-12-05,BAE Systems,UK,D1 Defense,Industrie & Defense,Europa
-AIT,green,stark,2026-12-05,Applied Industrial Technologies,USA,,Industrie & Defense,Nordamerika
-DASH,green,normal,2026-12-05,DoorDash,USA,A6 Internet,Kommunikation & Medien,Nordamerika
-ABDN.L,green,stark,2026-12-05,Aberdeen Group,UK,,Finanzen,Europa
-MTZ,green,stark,2026-12-05,MasTec,USA,,Industrie & Defense,Nordamerika
-TER,green,stark,2026-12-05,Teradyne,USA,A1 Semis Equipment,Technologie,Nordamerika
 WPM,green,normal,2026-12-05,Wheaton,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
+AIT,green,stark,2026-12-05,Applied Industrial Technologies,USA,,Industrie & Defense,Nordamerika
+MOS,green,normal,2026-12-05,Mosaic,USA,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika
+ABDN.L,green,stark,2026-12-05,Aberdeen Group,UK,,Finanzen,Europa
+TER,green,stark,2026-12-05,Teradyne,USA,A1 Semis Equipment,Technologie,Nordamerika
+MTZ,green,stark,2026-12-05,MasTec,USA,,Industrie & Defense,Nordamerika
 FN,green,stark,2026-12-05,Fabrinet,USA,A2 AI-Infra,Technologie,Nordamerika
 KLAC,green,stark,2026-12-05,KLA Corporation,USA,A1 Semis Equipment,Technologie,Nordamerika
-BARC.L,green,stark,2026-12-05,Barclays,UK,,Finanzen,Europa
-K.TO,green,stark,2026-12-05,Kinross Gold Corporation,Kanada,,Rohstoffe & Materialien,Nordamerika
 AFRM,green,stark,2026-12-05,Affirm,USA,E4 Fintech,Finanzen,Nordamerika
 PLD,green,stark,2026-12-05,Prologis,USA,H1 REITs,Immobilien,Nordamerika
 DOCN,green,stark,2026-12-05,DigitalOcean,USA,,Technologie,Nordamerika
@@ -120,9 +41,10 @@ CDE,green,stark,2026-12-05,Coeur Mining,USA,,Rohstoffe & Materialien,Nordamerika
 STM,green,stark,2026-12-05,STMicro,USA,A1 Analog,Technologie,Nordamerika
 SOXX,green,stark,2026-12-05,Semis-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 INTC,green,stark,2026-12-05,Intel,USA,A1 Foundry,Technologie,Nordamerika
-MOS,green,normal,2026-12-05,Mosaic Company (The),USA,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika
-LULU,red,normal,2026-12-05,Lululemon Athletica,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
+FTNT,green,normal,2026-12-05,Fortinet,USA,A4 Cyber,Technologie,Nordamerika
 META,green,normal,2026-12-05,Meta Platforms,USA,A3 Mega-Cap,Kommunikation & Medien,Nordamerika
+SNAP,green,normal,2026-12-05,Snap,USA,A6 Internet,Kommunikation & Medien,Nordamerika
+KOTAKBANK.NS,red,stark,2026-12-05,Kotak Mahindra Bank,Indien,,Finanzen,Asien-Pazifik
 EXPO,red,stark,2026-12-05,"Exponent, Inc.",USA,,Industrie & Defense,Nordamerika
 2319.HK,red,stark,2026-12-05,Mengniu Dairy,Hongkong,,Konsum defensiv,Asien-Pazifik
 0006.HK,red,stark,2026-12-05,Power Assets Holdings Limited,Hongkong,,Versorger,Asien-Pazifik
@@ -142,10 +64,8 @@ PGR,red,stark,2026-12-05,Progressive Corporation,USA,,Finanzen,Nordamerika
 DG,red,stark,2026-12-05,Dollar General,USA,,Konsum defensiv,Nordamerika
 ADANIPORTS.NS,red,stark,2026-12-05,Adani Ports & SEZ,Indien,,Industrie & Defense,Asien-Pazifik
 NXT.L,red,stark,2026-12-05,Next plc,UK,,Konsum zyklisch,Europa
-NTDOY,red,normal,2026-12-05,Nintendo,USA,A6 Gaming,Kommunikation & Medien,Nordamerika
 LEN,red,normal,2026-12-05,Lennar,USA,D5 Bau,Industrie & Defense,Nordamerika
-HL,green,stark,2026-12-05,Hecla Mining,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
-SNAP,green,normal,2026-12-05,Snap,USA,A6 Internet,Kommunikation & Medien,Nordamerika
+LULU,red,normal,2026-12-05,Lululemon Athletica,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
 RWE.DE,green,normal,2026-12-05,RWE,Deutschland,B4 Utilities,Versorger,Europa
 ANET,green,normal,2026-12-05,Arista Networks,USA,A2 AI-Infra,Technologie,Nordamerika
 PLTR,green,normal,2026-12-05,Palantir Technologies,USA,D1 Defense,Technologie,Nordamerika
@@ -154,8 +74,8 @@ GD,green,normal,2026-12-05,General Dynamics,USA,D1 Defense,Industrie & Defense,N
 P911.DE,green,normal,2026-12-05,Porsche,Deutschland,G1 Konsum zyklisch,Konsum zyklisch,Europa
 PANW,green,normal,2026-12-05,Palo Alto Networks,USA,A4 Cyber,Technologie,Nordamerika
 NET,green,normal,2026-12-05,Cloudflare,USA,A4 Software,Technologie,Nordamerika
-FTNT,green,normal,2026-12-05,Fortinet,USA,A4 Cyber,Technologie,Nordamerika
 AIR.PA,green,normal,2026-12-05,Airbus,Deutschland,D2 Aerospace,Industrie & Defense,Europa
+HL,green,stark,2026-12-05,Hecla Mining,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
 CRWD,green,normal,2026-12-05,CrowdStrike,USA,A4 Cyber,Technologie,Nordamerika
 RGLD,green,normal,2026-12-05,Royal Gold,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
 NXPI,green,normal,2026-12-05,NXP Semiconductors,USA,A1 Analog,Technologie,Nordamerika
@@ -163,11 +83,8 @@ SAAB-B.ST,green,normal,2026-12-05,Saab B,Schweden,D1 Defense,Industrie & Defense
 OKTA,green,normal,2026-12-05,"Okta, Inc.",USA,A4 Cyber,Technologie,Nordamerika
 ABNB,green,normal,2026-12-05,Airbnb,USA,A6 Internet,Kommunikation & Medien,Nordamerika
 GXI.DE,green,normal,2026-12-05,Gerresheimer,Deutschland,L2 Nebenwerte DE,Rohstoffe & Materialien,Europa
-LLOY.L,green,stark,2026-12-05,Lloyds Banking Group,UK,,Finanzen,Europa
-KOTAKBANK.NS,red,stark,2026-12-05,Kotak Mahindra Bank,Indien,,Finanzen,Asien-Pazifik
+BOL.ST,green,stark,2026-12-05,Boliden,Schweden,,Rohstoffe & Materialien,Europa
 ABB.ST,green,stark,2026-12-05,ABB Ltd,Schweden,,Industrie & Defense,Europa
-034020.KS,green,stark,2026-12-05,Doosan Enerbility,Korea,,Industrie & Defense,Asien-Pazifik
-LEU,green,stark,2026-12-05,Centrus,USA,B1 Nuklear,Versorger,Nordamerika
 AVAV,green,stark,2026-12-05,AeroVironment,USA,D1 Defense,Industrie & Defense,Nordamerika
 RHM.DE,green,stark,2026-12-05,Rheinmetall,Deutschland,D1 Defense,Industrie & Defense,Europa
 RIVN,green,stark,2026-12-05,Rivian,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
@@ -177,6 +94,7 @@ GC=F,green,stark,2026-12-05,Gold,Global,C1 Edelmetalle,Rohstoffe & Materialien,G
 SQM,green,stark,2026-12-05,SQM,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
 CLSK,green,stark,2026-12-05,CleanSpark,USA,A2 Miner-Pivot,Technologie,Nordamerika
 TTMI,green,stark,2026-12-05,TTM Technologies,USA,,Technologie,Nordamerika
+BKR,green,stark,2026-12-05,Baker Hughes,USA,B2 Öl & Gas,Energie,Nordamerika
 APLD,green,stark,2026-12-05,Applied Digital,USA,A2 Miner-Pivot,Technologie,Nordamerika
 ABBN.SW,green,stark,2026-12-05,ABB Ltd,Schweiz,B1 Grid,Versorger,Europa
 PAAS,green,stark,2026-12-05,Pan American Silver,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
@@ -185,15 +103,14 @@ GLW,green,stark,2026-12-05,Corning Inc.,USA,,Technologie,Nordamerika
 FLEX,green,stark,2026-12-05,Flex Ltd.,USA,,Technologie,Nordamerika
 GEV,green,stark,2026-12-05,GE Vernova,USA,B1 Grid,Versorger,Nordamerika
 005490.KS,green,stark,2026-12-05,POSCO,Korea,,Rohstoffe & Materialien,Asien-Pazifik
-2317.TW,green,stark,2026-12-05,Hon Hai (Foxconn),Taiwan,,Technologie,Asien-Pazifik
 UEC,green,stark,2026-12-05,Uranium Energy,USA,B1 Uran,Versorger,Nordamerika
 NXE,green,stark,2026-12-05,NexGen,USA,B1 Uran,Versorger,Nordamerika
 RIO.AX,green,stark,2026-12-05,Rio Tinto,Australien,,Rohstoffe & Materialien,Asien-Pazifik
+KTOS,green,stark,2026-12-05,Kratos Defense & Security Solutions,USA,D1 Defense,Industrie & Defense,Nordamerika
+LEU,green,stark,2026-12-05,Centrus,USA,B1 Nuklear,Versorger,Nordamerika
+034020.KS,green,stark,2026-12-05,Doosan Enerbility,Korea,,Industrie & Defense,Asien-Pazifik
 2382.TW,green,stark,2026-12-05,Quanta Computer,Taiwan,,Technologie,Asien-Pazifik
 JBL,green,stark,2026-12-05,Jabil,USA,,Technologie,Nordamerika
-VRT,green,stark,2026-12-05,Vertiv,USA,A2 AI-Infra,Technologie,Nordamerika
-6146.T,green,stark,2026-12-05,Disco,Japan,,Technologie,Asien-Pazifik
-HLE.DE,green,stark,2026-12-05,Hella,Deutschland,,Konsum zyklisch,Europa
 7011.T,green,stark,2026-12-05,Mitsubishi Heavy,Japan,,Industrie & Defense,Asien-Pazifik
 MBLY,green,stark,2026-12-05,Mobileye,USA,A7 Robotik,Technologie,Nordamerika
 7012.T,green,stark,2026-12-05,Kawasaki Heavy,Japan,,Industrie & Defense,Asien-Pazifik
@@ -204,25 +121,23 @@ VALE,green,stark,2026-12-05,Vale,USA,C2 Industriemetalle,Rohstoffe & Materialien
 NDA.DE,green,stark,2026-12-05,Aurubis,Deutschland,,Rohstoffe & Materialien,Europa
 GOOG,green,stark,2026-12-05,Alphabet Inc. (Class C),USA,,Kommunikation & Medien,Nordamerika
 ENS,green,stark,2026-12-05,EnerSys,USA,,Industrie & Defense,Nordamerika
-KTOS,green,stark,2026-12-05,Kratos Defense & Security Solutions,USA,D1 Defense,Industrie & Defense,Nordamerika
 0960.HK,green,stark,2026-12-05,Longfor Properties,Hongkong,,Immobilien,Asien-Pazifik
+CCJ,green,stark,2026-12-05,Cameco,USA,B1 Uran,Versorger,Nordamerika
+STX,green,stark,2026-12-05,Seagate Technology,USA,,Technologie,Nordamerika
 GOOGL,green,stark,2026-12-05,Alphabet Inc. (Class A),USA,A3 Mega-Cap,Kommunikation & Medien,Nordamerika
-SI=F,green,stark,2026-12-05,Silber,Global,C1 Edelmetalle,Rohstoffe & Materialien,Global
 ASTS,green,stark,2026-12-05,AST SpaceMobile,USA,D2 Space,Industrie & Defense,Nordamerika
 ANTO.L,green,stark,2026-12-05,Antofagasta plc,UK,,Rohstoffe & Materialien,Europa
 QBTS,green,stark,2026-12-05,D-Wave,USA,A5 Quantum,Technologie,Nordamerika
-WCH.DE,green,stark,2026-12-05,Wacker Chemie,Deutschland,,Rohstoffe & Materialien,Europa
 RGTI,green,stark,2026-12-05,Rigetti,USA,A5 Quantum,Technologie,Nordamerika
 CMI,green,stark,2026-12-05,Cummins,USA,,Industrie & Defense,Nordamerika
 URA,green,stark,2026-12-05,Uran-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 QUBT,green,stark,2026-12-05,Quantum Computing,USA,A5 Quantum,Technologie,Nordamerika
 CGNX,green,stark,2026-12-05,Cognex,USA,,Technologie,Nordamerika
 IREN,green,stark,2026-12-05,IREN,USA,A2 Miner-Pivot,Technologie,Nordamerika
-CCJ,green,stark,2026-12-05,Cameco,USA,B1 Uran,Versorger,Nordamerika
-STX,green,stark,2026-12-05,Seagate Technology,USA,,Technologie,Nordamerika
-BKR,green,stark,2026-12-05,Baker Hughes,USA,B2 Öl & Gas,Energie,Nordamerika
-WEIR.L,green,stark,2026-12-05,Weir,UK,,Industrie & Defense,Europa
-PRY.MI,green,stark,2026-12-05,Prysmian,Italien,,Industrie & Defense,Europa
+6146.T,green,stark,2026-12-05,Disco,Japan,,Technologie,Asien-Pazifik
+VRT,green,stark,2026-12-05,Vertiv,USA,A2 AI-Infra,Technologie,Nordamerika
+SI=F,green,stark,2026-12-05,Silber,Global,C1 Edelmetalle,Rohstoffe & Materialien,Global
+NFLX,green,stark,2026-12-05,Netflix,USA,A6 Internet,Kommunikation & Medien,Nordamerika
 AA,green,stark,2026-12-05,Alcoa,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
 6954.T,green,stark,2026-12-05,Fanuc,Japan,A7 Robotik,Technologie,Asien-Pazifik
 ARWR,green,stark,2026-12-05,Arrowhead Pharmaceuticals,USA,,Gesundheit,Nordamerika
@@ -234,9 +149,8 @@ IONQ,green,stark,2026-12-05,IonQ,USA,A5 Quantum,Technologie,Nordamerika
 SE,green,stark,2026-12-05,Sea,USA,K1 China Tech,Konsum zyklisch,Nordamerika
 TKR,green,stark,2026-12-05,Timken,USA,,Industrie & Defense,Nordamerika
 NVT,green,stark,2026-12-05,nVent Electric plc,USA,,Industrie & Defense,Nordamerika
-0881.HK,green,stark,2026-12-05,Zhongsheng Group,Hongkong,,Konsum zyklisch,Asien-Pazifik
+HXL,green,stark,2026-12-05,Hexcel,USA,,Industrie & Defense,Nordamerika
 PDN.AX,green,stark,2026-12-05,Paladin Energy,Australien,,Energie,Asien-Pazifik
-NEL.OL,green,stark,2026-12-05,Nel,Norwegen,B3 Renewables,Energie,Europa
 BHP,green,stark,2026-12-05,BHP,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
 KGX.DE,green,stark,2026-12-05,KION Group,Deutschland,A7 Robotik,Technologie,Europa
 PAL.VI,green,stark,2026-12-05,Palfinger,Österreich,,Industrie & Defense,Europa
@@ -246,78 +160,68 @@ NOV,green,stark,2026-12-05,NOV Inc.,USA,,Energie,Nordamerika
 HUBB,green,stark,2026-12-05,Hubbell Incorporated,USA,B1 Grid,Versorger,Nordamerika
 DTM,green,stark,2026-12-05,DT Midstream,USA,,Energie,Nordamerika
 AVGO,green,stark,2026-12-05,Broadcom,USA,A1 Fabless,Technologie,Nordamerika
+WEIR.L,green,stark,2026-12-05,Weir,UK,,Industrie & Defense,Europa
+PRY.MI,green,stark,2026-12-05,Prysmian,Italien,,Industrie & Defense,Europa
+0881.HK,green,stark,2026-12-05,Zhongsheng Group,Hongkong,,Konsum zyklisch,Asien-Pazifik
 CSCO,green,stark,2026-12-05,Cisco,USA,A2 AI-Infra,Technologie,Nordamerika
-LRCX,green,stark,2026-12-05,Lam Research,USA,A1 Semis Equipment,Technologie,Nordamerika
-HXL,green,stark,2026-12-05,Hexcel,USA,,Industrie & Defense,Nordamerika
-9984.T,green,stark,2026-12-05,SoftBank Group,Japan,,Kommunikation & Medien,Asien-Pazifik
-NFLX,green,stark,2026-12-05,Netflix,USA,A6 Internet,Kommunikation & Medien,Nordamerika
-005930.KS,green,stark,2026-12-05,Samsung Electronics,Korea,,Technologie,Asien-Pazifik
 MCHP,green,stark,2026-12-05,Microchip Technology,USA,A1 Analog,Technologie,Nordamerika
+LRCX,green,stark,2026-12-05,Lam Research,USA,A1 Semis Equipment,Technologie,Nordamerika
 FCFS,green,stark,2026-12-05,FirstCash,USA,,Finanzen,Nordamerika
-ST,green,stark,2026-12-05,Sensata Technologies,USA,,Industrie & Defense,Nordamerika
-CMC,green,stark,2026-12-05,Commercial Metals,USA,,Rohstoffe & Materialien,Nordamerika
 RIO,green,stark,2026-12-05,Rio Tinto,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
-FMG.AX,green,stark,2026-12-05,Fortescue,Australien,,Rohstoffe & Materialien,Asien-Pazifik
-AG,green,stark,2026-12-05,First Majestic,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
+BWXT,green,stark,2026-12-05,BWX Technologies,USA,,Industrie & Defense,Nordamerika
 RIO.L,green,stark,2026-12-05,Rio Tinto,UK,,Rohstoffe & Materialien,Europa
 051910.KS,green,stark,2026-12-05,LG Chem,Korea,,Rohstoffe & Materialien,Asien-Pazifik
 NOVT,green,stark,2026-12-05,Novanta,USA,,Technologie,Nordamerika
 IBKR,green,stark,2026-12-05,Interactive Brokers,USA,E2 Börsen & Payments,Finanzen,Nordamerika
-BWXT,green,stark,2026-12-05,BWX Technologies,USA,,Industrie & Defense,Nordamerika
 AMKR,green,stark,2026-12-05,Amkor Technology,USA,,Technologie,Nordamerika
+AG,green,stark,2026-12-05,First Majestic,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
+2308.TW,green,stark,2026-12-05,Delta Electronics,Taiwan,,Technologie,Asien-Pazifik
 CIEN,green,stark,2026-12-05,Ciena,USA,A2 AI-Infra,Technologie,Nordamerika
 HOT.DE,green,stark,2026-12-05,Hochtief,Deutschland,D5 Bau,Industrie & Defense,Europa
-IPGP,green,stark,2026-12-05,IPG Photonics,USA,,Technologie,Nordamerika
 2628.HK,green,stark,2026-12-05,China Life,Hongkong,,Finanzen,Asien-Pazifik
+IPGP,green,stark,2026-12-05,IPG Photonics,USA,,Technologie,Nordamerika
 ALB,green,stark,2026-12-05,Albemarle Corporation,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
 EME,green,stark,2026-12-05,Emcor,USA,,Industrie & Defense,Nordamerika
 HUT,green,stark,2026-12-05,Hut 8,USA,I2 Krypto-Aktien,Finanzen,Nordamerika
-2308.TW,green,stark,2026-12-05,Delta Electronics,Taiwan,,Technologie,Asien-Pazifik
-APTV,green,stark,2026-12-05,Aptiv,USA,,Konsum zyklisch,Nordamerika
-RKT.L,red,stark,2026-12-12,Reckitt,UK,,Konsum defensiv,Europa
-TTC,red,stark,2026-12-12,Toro,USA,,Industrie & Defense,Nordamerika
+9984.T,green,stark,2026-12-05,SoftBank Group,Japan,,Kommunikation & Medien,Asien-Pazifik
+CB,red,stark,2026-12-12,Chubb Limited,USA,,Finanzen,Nordamerika
+STE,red,stark,2026-12-12,Steris,USA,,Gesundheit,Nordamerika
 TRV,red,stark,2026-12-12,Travelers Companies (The),USA,,Finanzen,Nordamerika
 CHE,red,stark,2026-12-12,Chemed Corp.,USA,,Gesundheit,Nordamerika
-CB,red,stark,2026-12-12,Chubb Limited,USA,,Finanzen,Nordamerika
-RYAN,red,stark,2026-12-12,Ryan Specialty,USA,,Finanzen,Nordamerika
+TTC,red,stark,2026-12-12,Toro,USA,,Industrie & Defense,Nordamerika
+COST,red,stark,2026-12-12,Costco,USA,G2 Staples,Konsum defensiv,Nordamerika
+MRSH,red,stark,2026-12-12,Marsh McLennan,USA,,Finanzen,Nordamerika
 PVH,red,stark,2026-12-12,PVH Corp.,USA,,Konsum zyklisch,Nordamerika
 TREX,red,stark,2026-12-12,Trex,USA,,Industrie & Defense,Nordamerika
-MAR,red,stark,2026-12-12,Marriott International,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
-MRSH,red,stark,2026-12-12,Marsh McLennan,USA,,Finanzen,Nordamerika
 TSCO,red,stark,2026-12-12,Tractor Supply,USA,,Konsum zyklisch,Nordamerika
-COST,red,stark,2026-12-12,Costco,USA,G2 Staples,Konsum defensiv,Nordamerika
-CRL,red,stark,2026-12-12,Charles River Laboratories,USA,,Gesundheit,Nordamerika
+RYAN,red,stark,2026-12-12,Ryan Specialty,USA,,Finanzen,Nordamerika
+MAR,red,stark,2026-12-12,Marriott International,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
 ROP,red,stark,2026-12-12,Roper Technologies,USA,,Technologie,Nordamerika
-COLM,red,stark,2026-12-12,Columbia Sportswear,USA,,Konsum zyklisch,Nordamerika
-GEHC,red,stark,2026-12-12,GE HealthCare,USA,,Gesundheit,Nordamerika
-ECL,red,stark,2026-12-12,Ecolab,USA,,Rohstoffe & Materialien,Nordamerika
-MO,red,stark,2026-12-12,Altria,USA,,Konsum defensiv,Nordamerika
-8766.T,red,stark,2026-12-12,Tokio Marine,Japan,,Immobilien,Asien-Pazifik
-BBY,red,stark,2026-12-12,Best Buy,USA,,Konsum zyklisch,Nordamerika
-5108.T,red,stark,2026-12-12,Bridgestone,Japan,,Konsum zyklisch,Asien-Pazifik
-GHC,red,stark,2026-12-12,Graham Holdings,USA,,Konsum zyklisch,Nordamerika
+CRL,red,stark,2026-12-12,Charles River Laboratories,USA,,Gesundheit,Nordamerika
 EL,red,stark,2026-12-12,Estée Lauder Companies (The),USA,,Konsum defensiv,Nordamerika
-IMCD.AS,red,stark,2026-12-12,IMCD,Niederlande,,Rohstoffe & Materialien,Europa
-DOL.TO,red,stark,2026-12-12,Dollarama Inc.,Kanada,,Konsum defensiv,Nordamerika
-WAT,red,stark,2026-12-12,Waters Corporation,USA,,Gesundheit,Nordamerika
-CROX,red,stark,2026-12-12,Crocs,USA,,Konsum zyklisch,Nordamerika
-EVN.VI,red,stark,2026-12-12,EVN,Österreich,,Versorger,Europa
-A,red,stark,2026-12-12,Agilent Technologies,USA,,Gesundheit,Nordamerika
+COLM,red,stark,2026-12-12,Columbia Sportswear,USA,,Konsum zyklisch,Nordamerika
 SVT.L,red,stark,2026-12-12,Severn Trent,UK,,Versorger,Europa
+A,red,stark,2026-12-12,Agilent Technologies,USA,,Gesundheit,Nordamerika
+EVN.VI,red,stark,2026-12-12,EVN,Österreich,,Versorger,Europa
+CROX,red,stark,2026-12-12,Crocs,USA,,Konsum zyklisch,Nordamerika
+WAT,red,stark,2026-12-12,Waters Corporation,USA,,Gesundheit,Nordamerika
+DOL.TO,red,stark,2026-12-12,Dollarama Inc.,Kanada,,Konsum defensiv,Nordamerika
 CHD,red,stark,2026-12-12,Church & Dwight,USA,,Konsum defensiv,Nordamerika
+IMCD.AS,red,stark,2026-12-12,IMCD,Niederlande,,Rohstoffe & Materialien,Europa
+GHC,red,stark,2026-12-12,Graham Holdings,USA,,Konsum zyklisch,Nordamerika
+5108.T,red,stark,2026-12-12,Bridgestone,Japan,,Konsum zyklisch,Asien-Pazifik
+BBY,red,stark,2026-12-12,Best Buy,USA,,Konsum zyklisch,Nordamerika
+8766.T,red,stark,2026-12-12,Tokio Marine,Japan,,Immobilien,Asien-Pazifik
+MO,red,stark,2026-12-12,Altria,USA,,Konsum defensiv,Nordamerika
+ECL,red,stark,2026-12-12,Ecolab,USA,,Rohstoffe & Materialien,Nordamerika
+GEHC,red,stark,2026-12-12,GE HealthCare,USA,,Gesundheit,Nordamerika
 AVY,red,stark,2026-12-12,Avery Dennison,USA,,Rohstoffe & Materialien,Nordamerika
-ALV.DE,red,stark,2026-12-12,Allianz,Deutschland,E3 Versicherer,Finanzen,Europa
-ADP,red,stark,2026-12-12,Automatic Data Processing,USA,,Industrie & Defense,Nordamerika
-C,red,normal,2026-12-12,Citigroup,USA,E1 Banken,Finanzen,Nordamerika
-RMS.PA,red,normal,2026-12-12,Hermès,Frankreich,G1 Konsum zyklisch,Konsum zyklisch,Europa
 IWM,red,normal,2026-12-12,Russell 2000,USA,L1 Small Caps,ETFs & Indizes,Nordamerika
-SAN.MC,red,normal,2026-12-12,Santander,Spanien,E1 Banken,Finanzen,Europa
-STLD,red,normal,2026-12-12,Steel Dynamics,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
-QCOM,red,normal,2026-12-12,Qualcomm,USA,A1 Fabless,Technologie,Nordamerika
+ADP,red,stark,2026-12-12,Automatic Data Processing,USA,,Industrie & Defense,Nordamerika
+RMS.PA,red,normal,2026-12-12,Hermès,Frankreich,G1 Konsum zyklisch,Konsum zyklisch,Europa
 CF,red,normal,2026-12-12,CF Industries,USA,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika
 FDX,red,normal,2026-12-12,FedEx,USA,D4 Transport,Industrie & Defense,Nordamerika
 NEE,red,normal,2026-12-12,NextEra Energy,USA,B4 Utilities,Versorger,Nordamerika
-PEP,red,normal,2026-12-12,PepsiCo,USA,G2 Staples,Konsum defensiv,Nordamerika
 XLU,red,normal,2026-12-12,Utilities-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 PHM,red,normal,2026-12-12,PulteGroup,USA,D5 Bau,Industrie & Defense,Nordamerika
 AV.L,red,stark,2026-12-12,Aviva,UK,,Finanzen,Europa
@@ -330,13 +234,11 @@ HLT,red,stark,2026-12-12,Hilton Worldwide,USA,G1 Konsum zyklisch,Konsum zyklisch
 LIN,red,normal,2026-12-12,Linde plc,USA,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika
 PYPL,red,normal,2026-12-12,PayPal,USA,E2 Börsen & Payments,Finanzen,Nordamerika
 CSX,red,normal,2026-12-12,CSX Corporation,USA,D4 Transport,Industrie & Defense,Nordamerika
-TSLA,red,normal,2026-12-12,"Tesla, Inc.",USA,A7 Robotik,Konsum zyklisch,Nordamerika
 UNP,red,normal,2026-12-12,Union Pacific Corporation,USA,D4 Transport,Industrie & Defense,Nordamerika
 SYK,red,normal,2026-12-12,Stryker Corporation,USA,F3 Medtech,Gesundheit,Nordamerika
 DHI,red,normal,2026-12-12,D. R. Horton,USA,D5 Bau,Industrie & Defense,Nordamerika
-EMR,red,normal,2026-12-12,Emerson Electric,USA,D3 Maschinenbau,Industrie & Defense,Nordamerika
 EXLS,red,stark,2026-12-12,EXL Service,USA,,Industrie & Defense,Nordamerika
-STE,red,stark,2026-12-12,Steris,USA,,Gesundheit,Nordamerika
+RKT.L,red,stark,2026-12-12,Reckitt,UK,,Konsum defensiv,Europa
 EW,red,stark,2026-12-12,Edwards Lifesciences,USA,,Gesundheit,Nordamerika
 IFX.DE,green,stark,2026-12-12,Infineon Technologies,Deutschland,A1 Analog,Technologie,Europa
 AAF.L,green,stark,2026-12-12,Airtel Africa,UK,,Kommunikation & Medien,Europa
@@ -347,12 +249,11 @@ WMS,green,stark,2026-12-12,Advanced Drainage Systems,USA,,Industrie & Defense,No
 COALINDIA.NS,green,stark,2026-12-12,Coal India,Indien,,Energie,Asien-Pazifik
 DY,green,stark,2026-12-12,Dycom Industries,USA,,Industrie & Defense,Nordamerika
 1928.HK,green,stark,2026-12-12,Sands China,Hongkong,,Konsum zyklisch,Asien-Pazifik
-035420.KS,green,stark,2026-12-12,Naver,Korea,,Kommunikation & Medien,Asien-Pazifik
 2899.HK,green,stark,2026-12-12,Zijin Mining,Hongkong,,Rohstoffe & Materialien,Asien-Pazifik
 PRX.AS,green,stark,2026-12-12,Prosus,Niederlande,,Technologie,Europa
 0175.HK,green,stark,2026-12-12,Geely Auto,Hongkong,,Konsum zyklisch,Asien-Pazifik
 SEDG,green,stark,2026-12-12,SolarEdge,USA,B3 Renewables,Energie,Nordamerika
-COPX,green,stark,2026-12-12,Kupferminer-ETF,USA,ETF,ETFs & Indizes,Nordamerika
+KWEB,green,stark,2026-12-12,China-Internet-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 1024.HK,green,stark,2026-12-12,Kuaishou,Hongkong,,Kommunikation & Medien,Asien-Pazifik
 HOG,red,stark,2026-12-12,Harley-Davidson,USA,,Konsum zyklisch,Nordamerika
 HIMS,green,stark,2026-12-12,Hims & Hers Health,USA,F4 Krankenversicherer,Gesundheit,Nordamerika
@@ -368,63 +269,61 @@ PL=F,green,stark,2026-12-12,Platin,Global,C1 Edelmetalle,Rohstoffe & Materialien
 BIDU,green,stark,2026-12-12,Baidu,USA,K1 China Tech,Kommunikation & Medien,Nordamerika
 9888.HK,green,stark,2026-12-12,Baidu,Hongkong,,Kommunikation & Medien,Asien-Pazifik
 IVN.TO,green,stark,2026-12-12,Ivanhoe,Kanada,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
-LEA,green,stark,2026-12-12,Lear,USA,,Konsum zyklisch,Nordamerika
 SAND.ST,green,stark,2026-12-12,Sandvik,Schweden,,Industrie & Defense,Europa
-KWEB,green,stark,2026-12-12,China-Internet-ETF,USA,ETF,ETFs & Indizes,Nordamerika
-IBE.MC,red,stark,2026-12-12,Iberdrola,Spanien,B4 Utilities,Versorger,Europa
-HOOD,green,normal,2026-12-12,Robinhood Markets,USA,E2 Börsen & Payments,Finanzen,Nordamerika
-UU.L,red,stark,2026-12-12,United Utilities,UK,,Versorger,Europa
-CDW,red,stark,2026-12-12,CDW Corporation,USA,,Technologie,Nordamerika
-CTC-A.TO,red,stark,2026-12-12,Canadian Tire Corporation Limited,Kanada,,Konsum zyklisch,Nordamerika
-AI.PA,red,stark,2026-12-12,Air Liquide,Frankreich,,Rohstoffe & Materialien,Europa
-CPAY,red,stark,2026-12-12,Corpay,USA,,Finanzen,Nordamerika
-COKE,red,stark,2026-12-12,Coca-Cola Consolidated,USA,,Konsum defensiv,Nordamerika
-HEN3.DE,red,stark,2026-12-12,Henkel,Deutschland,,Konsum zyklisch,Europa
-ASRNL.AS,red,stark,2026-12-12,ASR Nederland,Niederlande,,Finanzen,Europa
-GKOS,red,stark,2026-12-12,Glaukos,USA,,Gesundheit,Nordamerika
-PG,red,stark,2026-12-12,Procter & Gamble,USA,G2 Staples,Konsum defensiv,Nordamerika
-CCL-B.TO,red,stark,2026-12-12,CCL Industries Inc.,Kanada,,Konsum zyklisch,Nordamerika
+COPX,green,stark,2026-12-12,Kupferminer-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 4502.T,red,stark,2026-12-12,Takeda,Japan,,Gesundheit,Asien-Pazifik
-VNT,red,stark,2026-12-12,Vontier,USA,,Technologie,Nordamerika
+CCL-B.TO,red,stark,2026-12-12,CCL Industries Inc.,Kanada,,Konsum zyklisch,Nordamerika
+PG,red,stark,2026-12-12,Procter & Gamble,USA,G2 Staples,Konsum defensiv,Nordamerika
+GKOS,red,stark,2026-12-12,Glaukos,USA,,Gesundheit,Nordamerika
 BILL,red,stark,2026-12-12,Bill Holdings,USA,,Technologie,Nordamerika
-JD,green,normal,2026-12-12,JD.com,USA,K1 China Tech,Konsum zyklisch,Nordamerika
+HEN3.DE,red,stark,2026-12-12,Henkel,Deutschland,,Konsum zyklisch,Europa
+VNT,red,stark,2026-12-12,Vontier,USA,,Technologie,Nordamerika
+COKE,red,stark,2026-12-12,Coca-Cola Consolidated,USA,,Konsum defensiv,Nordamerika
+AI.PA,red,stark,2026-12-12,Air Liquide,Frankreich,,Rohstoffe & Materialien,Europa
+CTC-A.TO,red,stark,2026-12-12,Canadian Tire Corporation Limited,Kanada,,Konsum zyklisch,Nordamerika
+CDW,red,stark,2026-12-12,CDW Corporation,USA,,Technologie,Nordamerika
+UU.L,red,stark,2026-12-12,United Utilities,UK,,Versorger,Europa
+HOOD,green,normal,2026-12-12,Robinhood Markets,USA,E2 Börsen & Payments,Finanzen,Nordamerika
+IBE.MC,red,stark,2026-12-12,Iberdrola,Spanien,B4 Utilities,Versorger,Europa
+CPAY,red,stark,2026-12-12,Corpay,USA,,Finanzen,Nordamerika
+ASRNL.AS,red,stark,2026-12-12,ASR Nederland,Niederlande,,Finanzen,Europa
+G24.DE,green,normal,2026-12-12,Scout24,Deutschland,L2 Nebenwerte DE,Kommunikation & Medien,Europa
+MU,green,normal,2026-12-12,Micron Technology,USA,A1 Memory,Technologie,Nordamerika
 MRVL,green,normal,2026-12-12,Marvell Technology,USA,A1 Fabless,Technologie,Nordamerika
 LITE,green,normal,2026-12-12,Lumentum,USA,A2 AI-Infra,Technologie,Nordamerika
 BKNG,green,normal,2026-12-12,Booking Holdings,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
-VOD.L,green,normal,2026-12-12,Vodafone Group,UK,J1 Telekom,Kommunikation & Medien,Europa
+JD,green,normal,2026-12-12,JD.com,USA,K1 China Tech,Konsum zyklisch,Nordamerika
 UCG.MI,green,normal,2026-12-12,UniCredit,Italien,E1 Banken,Finanzen,Europa
-SHOP,green,normal,2026-12-12,Shopify,USA,A6 Internet,Kommunikation & Medien,Nordamerika
+VOD.L,green,normal,2026-12-12,Vodafone Group,UK,J1 Telekom,Kommunikation & Medien,Europa
 AMT,green,normal,2026-12-12,American Tower,USA,H1 REITs,Immobilien,Nordamerika
-G24.DE,green,normal,2026-12-12,Scout24,Deutschland,L2 Nebenwerte DE,Kommunikation & Medien,Europa
-MU,green,normal,2026-12-12,Micron Technology,USA,A1 Memory,Technologie,Nordamerika
+SHOP,green,normal,2026-12-12,Shopify,USA,A6 Internet,Kommunikation & Medien,Nordamerika
+ZBH,red,stark,2026-12-19,Zimmer Biomet,USA,,Gesundheit,Nordamerika
+CHYM,red,stark,2026-12-19,Chime Financial,USA,,Finanzen,Nordamerika
 CHH,red,stark,2026-12-19,Choice Hotels,USA,,Konsum zyklisch,Nordamerika
 GXO,red,stark,2026-12-19,GXO Logistics,USA,,Industrie & Defense,Nordamerika
-DHL.DE,red,normal,2026-12-19,Deutsche Post,Deutschland,D4 Transport,Industrie & Defense,Europa
-PK,red,stark,2026-12-19,Park Hotels & Resorts,USA,,Immobilien,Nordamerika
 AZN.L,red,stark,2026-12-19,AstraZeneca,UK,,Gesundheit,Europa
-1997.HK,red,stark,2026-12-19,Wharf Real Estate Investment Company Limited,Hongkong,,Immobilien,Asien-Pazifik
-ZBH,red,stark,2026-12-19,Zimmer Biomet,USA,,Gesundheit,Nordamerika
 FCN,red,stark,2026-12-19,FTI Consulting,USA,,Industrie & Defense,Nordamerika
-APG,red,stark,2026-12-19,APi Group,USA,,Industrie & Defense,Nordamerika
 2020.HK,red,stark,2026-12-19,Anta Sports,Hongkong,,Konsum zyklisch,Asien-Pazifik
-USFD,red,stark,2026-12-19,US Foods,USA,,Konsum defensiv,Nordamerika
+DHL.DE,red,normal,2026-12-19,Deutsche Post,Deutschland,D4 Transport,Industrie & Defense,Europa
 FSV.TO,red,stark,2026-12-19,FirstService Corporation,Kanada,,Immobilien,Nordamerika
 KNSL,red,stark,2026-12-19,Kinsale Capital Group,USA,,Finanzen,Nordamerika
+APG,red,stark,2026-12-19,APi Group,USA,,Industrie & Defense,Nordamerika
 RCL,red,normal,2026-12-19,Royal Caribbean Group,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
+1997.HK,red,stark,2026-12-19,Wharf Real Estate Investment Company Limited,Hongkong,,Immobilien,Asien-Pazifik
+NESN.SW,red,normal,2026-12-19,Nestlé SA,Schweiz,G2 Staples,Konsum defensiv,Europa
+USFD,red,stark,2026-12-19,US Foods,USA,,Konsum defensiv,Nordamerika
 ENX.PA,red,stark,2026-12-19,Euronext,Frankreich,,Finanzen,Europa
-CHYM,red,stark,2026-12-19,Chime Financial,USA,,Finanzen,Nordamerika
-G1A.DE,red,stark,2026-12-19,GEA Group,Deutschland,,Industrie & Defense,Europa
-IHG.L,red,stark,2026-12-19,IHG Hotels & Resorts,UK,,Konsum zyklisch,Europa
-BNZL.L,red,stark,2026-12-19,Bunzl,UK,,Industrie & Defense,Europa
-ITX.MC,red,normal,2026-12-19,Inditex,Spanien,G1 Konsum zyklisch,Konsum zyklisch,Europa
-COR,red,stark,2026-12-19,Cencora,USA,,Gesundheit,Nordamerika
-WMG,red,stark,2026-12-19,Warner Music Group,USA,,Kommunikation & Medien,Nordamerika
 DOCU,red,stark,2026-12-19,Docusign,USA,,Technologie,Nordamerika
+MRNA,red,stark,2026-12-19,Moderna,USA,,Gesundheit,Nordamerika
+COR,red,stark,2026-12-19,Cencora,USA,,Gesundheit,Nordamerika
+AZN,red,normal,2026-12-19,AstraZeneca,USA,F1 Pharma,Gesundheit,Nordamerika
+WMG,red,stark,2026-12-19,Warner Music Group,USA,,Kommunikation & Medien,Nordamerika
+IHG.L,red,stark,2026-12-19,IHG Hotels & Resorts,UK,,Konsum zyklisch,Europa
 TXNM,red,stark,2026-12-19,TXNM Energy,USA,,Versorger,Nordamerika
 AMS.MC,red,stark,2026-12-19,Amadeus IT Group,Spanien,,Technologie,Europa
 DLTR,red,stark,2026-12-19,Dollar Tree,USA,,Konsum defensiv,Nordamerika
-MRNA,red,stark,2026-12-19,Moderna,USA,,Gesundheit,Nordamerika
 7203.T,red,stark,2026-12-19,Toyota,Japan,,Konsum zyklisch,Asien-Pazifik
+CME,red,stark,2026-12-19,CME Group,USA,E2 Börsen & Payments,Finanzen,Nordamerika
 KD,red,stark,2026-12-19,Kyndryl,USA,,Technologie,Nordamerika
 IDXX,red,stark,2026-12-19,Idexx Laboratories,USA,,Gesundheit,Nordamerika
 DRI,red,stark,2026-12-19,Darden Restaurants,USA,,Konsum zyklisch,Nordamerika
@@ -432,91 +331,74 @@ HEIA.AS,red,stark,2026-12-19,Heineken,Niederlande,,Konsum defensiv,Europa
 CBOE,red,stark,2026-12-19,Cboe Global Markets,USA,,Finanzen,Nordamerika
 EXPD,red,stark,2026-12-19,Expeditors International,USA,,Industrie & Defense,Nordamerika
 RACE.MI,red,stark,2026-12-19,Ferrari,Italien,,Konsum zyklisch,Europa
-CME,red,stark,2026-12-19,CME Group,USA,E2 Börsen & Payments,Finanzen,Nordamerika
-NESN.SW,red,normal,2026-12-19,Nestlé SA,Schweiz,G2 Staples,Konsum defensiv,Europa
-XYL,red,normal,2026-12-19,Xylem Inc.,USA,D6 Abfall & Wasser,Industrie & Defense,Nordamerika
+BNZL.L,red,stark,2026-12-19,Bunzl,UK,,Industrie & Defense,Europa
+G1A.DE,red,stark,2026-12-19,GEA Group,Deutschland,,Industrie & Defense,Europa
 NOVN.SW,red,normal,2026-12-19,Novartis International AG,Schweiz,F1 Pharma,Gesundheit,Europa
-CFR.SW,red,normal,2026-12-19,Compagnie Financière Richemont SA,Schweiz,G1 Konsum zyklisch,Konsum zyklisch,Europa
-MTX.DE,red,normal,2026-12-19,MTU Aero Engines,Deutschland,D2 Aerospace,Industrie & Defense,Europa
+B,red,normal,2026-12-19,Barrick,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
 NVO,red,normal,2026-12-19,Novo Nordisk,USA,F1 Pharma,Gesundheit,Nordamerika
 AEM,red,normal,2026-12-19,Agnico Eagle,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
 NEM,red,normal,2026-12-19,Newmont,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
 GDX,red,normal,2026-12-19,Goldminer-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 MC.PA,red,normal,2026-12-19,LVMH,Frankreich,G1 Konsum zyklisch,Konsum zyklisch,Europa
-MAERSK-B.CO,red,normal,2026-12-19,Maersk,Dänemark,D4 Transport,Industrie & Defense,Europa
 SBSW,red,normal,2026-12-19,Sibanye,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
+MTX.DE,red,normal,2026-12-19,MTU Aero Engines,Deutschland,D2 Aerospace,Industrie & Defense,Europa
 SYM,red,normal,2026-12-19,Symbotic,USA,A7 Robotik,Technologie,Nordamerika
 MRK.DE,red,stark,2026-12-19,Merck,Deutschland,,Gesundheit,Europa
-B,red,normal,2026-12-19,Barrick,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
-MP,red,normal,2026-12-19,MP Materials,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
-ETN,red,normal,2026-12-19,Eaton Corporation,USA,A2 AI-Infra,Industrie & Defense,Nordamerika
-MELI,red,normal,2026-12-19,MercadoLibre,USA,K1 China Tech,Konsum zyklisch,Nordamerika
-EEM,red,normal,2026-12-19,EM-ETF,USA,K2 EM,ETFs & Indizes,Nordamerika
-GLEN.L,red,normal,2026-12-19,Glencore,UK,C2 Industriemetalle,Rohstoffe & Materialien,Europa
+CFR.SW,red,normal,2026-12-19,Compagnie Financière Richemont SA,Schweiz,G1 Konsum zyklisch,Konsum zyklisch,Europa
 XHB,red,normal,2026-12-19,Homebuilder-ETF,USA,ETF,ETFs & Indizes,Nordamerika
-O,red,normal,2026-12-19,Realty Income,USA,H1 REITs,Immobilien,Nordamerika
-DAL,red,normal,2026-12-19,Delta Air Lines,USA,D4 Transport,Industrie & Defense,Nordamerika
-LMT,red,normal,2026-12-19,Lockheed Martin,USA,D1 Defense,Industrie & Defense,Nordamerika
-UPS,red,normal,2026-12-19,United Parcel Service,USA,D4 Transport,Industrie & Defense,Nordamerika
 SPG,red,normal,2026-12-19,Simon Property Group,USA,H1 REITs,Immobilien,Nordamerika
 EOAN.DE,red,normal,2026-12-19,E.ON,Deutschland,B4 Utilities,Versorger,Europa
 WM,red,normal,2026-12-19,Waste Management,USA,D6 Abfall & Wasser,Industrie & Defense,Nordamerika
-NOC,red,normal,2026-12-19,Northrop Grumman,USA,D1 Defense,Industrie & Defense,Nordamerika
 DUK,red,normal,2026-12-19,Duke Energy,USA,B4 Utilities,Versorger,Nordamerika
 HEI.DE,red,normal,2026-12-19,Heidelberg Materials,Deutschland,D5 Bau,Industrie & Defense,Europa
 SBUX,red,normal,2026-12-19,Starbucks,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
 VMC,red,normal,2026-12-19,Vulcan Materials Company,USA,D5 Bau,Industrie & Defense,Nordamerika
 SO,red,normal,2026-12-19,Southern Company,USA,B4 Utilities,Versorger,Nordamerika
-FNV,red,normal,2026-12-19,Franco-Nevada,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
-NUE,red,normal,2026-12-19,Nucor,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
 TTWO,red,normal,2026-12-19,Take-Two Interactive,USA,A6 Gaming,Kommunikation & Medien,Nordamerika
-RACE,red,normal,2026-12-19,Ferrari,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
-RAA.DE,red,normal,2026-12-19,Rational,Deutschland,L2 Nebenwerte DE,Industrie & Defense,Europa
 GSK,red,normal,2026-12-19,GSK,USA,F1 Pharma,Gesundheit,Nordamerika
-AZN,red,normal,2026-12-19,AstraZeneca,USA,F1 Pharma,Gesundheit,Nordamerika
+DAL,red,normal,2026-12-19,Delta Air Lines,USA,D4 Transport,Industrie & Defense,Nordamerika
 AMGN,red,stark,2026-12-19,Amgen,USA,F2 Biotech,Gesundheit,Nordamerika
-WN.TO,red,stark,2026-12-19,George Weston Limited,Kanada,,Konsum defensiv,Nordamerika
+PK,red,stark,2026-12-19,Park Hotels & Resorts,USA,,Immobilien,Nordamerika
 TGT,red,stark,2026-12-19,Target Corporation,USA,,Konsum defensiv,Nordamerika
-IDCC,green,stark,2026-12-19,InterDigital,USA,,Technologie,Nordamerika
 ASM.AS,green,stark,2026-12-19,ASM International,Niederlande,,Technologie,Europa
 SLR.MC,green,stark,2026-12-19,Solaria,Spanien,,Energie,Europa
 2618.HK,green,stark,2026-12-19,JD Logistics,Hongkong,,Industrie & Defense,Asien-Pazifik
 ARM,green,stark,2026-12-19,Arm,USA,A1 Fabless,Technologie,Nordamerika
 SMH,green,stark,2026-12-19,Semis-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 VOW3.DE,green,stark,2026-12-19,Volkswagen Group,Deutschland,G1 Konsum zyklisch,Konsum zyklisch,Europa
-0968.HK,green,stark,2026-12-19,Xinyi Solar,Hongkong,,Technologie,Asien-Pazifik
 AIXA.DE,green,stark,2026-12-19,Aixtron,Deutschland,,Technologie,Europa
-ALAB,green,normal,2026-12-19,Astera Labs,USA,A2 AI-Infra,Technologie,Nordamerika
+IDCC,green,stark,2026-12-19,InterDigital,USA,,Technologie,Nordamerika
+ASML.AS,green,stark,2026-12-19,ASML Holding,Niederlande,,Technologie,Europa
 ^NDX,green,normal,2026-12-19,Nasdaq 100,Global,Kompass,ETFs & Indizes,Global
 QQQ,green,normal,2026-12-19,Nasdaq-100-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 DDOG,green,normal,2026-12-19,Datadog,USA,A4 Software,Technologie,Nordamerika
 CEG,green,normal,2026-12-19,Constellation Energy,USA,B1 AI-Power,Versorger,Nordamerika
-CDNS,green,normal,2026-12-19,Cadence Design Systems,USA,A1 EDA,Technologie,Nordamerika
 SCHW,green,normal,2026-12-19,Charles Schwab Corporation,USA,E2 Börsen & Payments,Finanzen,Nordamerika
-ASML.AS,green,stark,2026-12-19,ASML Holding,Niederlande,,Technologie,Europa
 AMD,green,normal,2026-12-19,Advanced Micro Devices,USA,A1 Fabless,Technologie,Nordamerika
-1088.HK,green,stark,2026-12-19,China Shenhua Energy,Hongkong,,Energie,Asien-Pazifik
-9992.HK,green,stark,2026-12-19,Pop Mart,Hongkong,,Konsum zyklisch,Asien-Pazifik
-FCX,red,normal,2026-12-19,Freeport-McMoRan,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
+ALAB,green,normal,2026-12-19,Astera Labs,USA,A2 AI-Infra,Technologie,Nordamerika
+NU,green,normal,2026-12-19,Nubank,USA,E4 Fintech,Finanzen,Nordamerika
+0968.HK,green,stark,2026-12-19,Xinyi Solar,Hongkong,,Technologie,Asien-Pazifik
+IRM,green,stark,2026-12-19,Iron Mountain,USA,,Immobilien,Nordamerika
+AWK,red,stark,2026-12-19,American Water Works,USA,,Versorger,Nordamerika
 1211.HK,green,stark,2026-12-19,BYD Company,Hongkong,G1 Konsum zyklisch,Konsum zyklisch,Asien-Pazifik
 NNE,green,stark,2026-12-19,Nano Nuclear,USA,B1 Nuklear,Versorger,Nordamerika
 1378.HK,green,stark,2026-12-19,China Hongqiao Group,Hongkong,,Rohstoffe & Materialien,Asien-Pazifik
 ORCL,green,stark,2026-12-19,Oracle Corporation,USA,A3 Mega-Cap,Technologie,Nordamerika
 GLXY,green,stark,2026-12-19,Galaxy Digital,USA,I2 Krypto-Aktien,Finanzen,Nordamerika
 GS,green,stark,2026-12-19,Goldman Sachs,USA,E1 Banken,Finanzen,Nordamerika
-IRM,green,stark,2026-12-19,Iron Mountain,USA,,Immobilien,Nordamerika
+1088.HK,green,stark,2026-12-19,China Shenhua Energy,Hongkong,,Energie,Asien-Pazifik
 0883.HK,green,stark,2026-12-19,CNOOC Limited,Hongkong,,Energie,Asien-Pazifik
 CRDO,green,stark,2026-12-19,Credo,USA,A2 AI-Infra,Technologie,Nordamerika
 PAH3.DE,green,stark,2026-12-19,Porsche SE,Deutschland,,Konsum zyklisch,Europa
-MARA,green,stark,2026-12-19,MARA,USA,I2 Krypto-Aktien,Finanzen,Nordamerika
 ASML,green,stark,2026-12-19,ASML,USA,A1 Semis Equipment,Technologie,Nordamerika
 0101.HK,green,stark,2026-12-19,Hang Lung Properties Limited,Hongkong,,Immobilien,Asien-Pazifik
 FSLR,green,stark,2026-12-19,First Solar,USA,B3 Renewables,Energie,Nordamerika
 DLR,green,stark,2026-12-19,Digital Realty,USA,H1 REITs,Immobilien,Nordamerika
+9992.HK,green,stark,2026-12-19,Pop Mart,Hongkong,,Konsum zyklisch,Asien-Pazifik
 ACX.MC,green,stark,2026-12-19,Acerinox,Spanien,,Rohstoffe & Materialien,Europa
-NU,green,normal,2026-12-19,Nubank,USA,E4 Fintech,Finanzen,Nordamerika
 EQIX,green,normal,2026-12-19,Equinix,USA,H1 REITs,Immobilien,Nordamerika
-IGV,green,normal,2026-12-19,Software-ETF,USA,ETF,ETFs & Indizes,Nordamerika
+MARA,green,stark,2026-12-19,MARA,USA,I2 Krypto-Aktien,Finanzen,Nordamerika
+SNPS,green,normal,2026-12-19,Synopsys,USA,A1 EDA,Technologie,Nordamerika
 SSE.L,red,stark,2026-12-19,SSE plc,UK,,Versorger,Europa
 ASSA-B.ST,red,stark,2026-12-19,Assa Abloy B,Schweden,,Industrie & Defense,Europa
 GIB-A.TO,red,stark,2026-12-19,CGI Inc.,Kanada,,Technologie,Nordamerika
@@ -526,33 +408,146 @@ WTRG,red,stark,2026-12-19,Essential Utilities,USA,,Versorger,Nordamerika
 REN.AS,red,stark,2026-12-19,RELX,Niederlande,,Konsum zyklisch,Europa
 TLX.DE,red,stark,2026-12-19,Talanx,Deutschland,,Immobilien,Europa
 SPOT,red,stark,2026-12-19,Spotify,USA,A6 Internet,Kommunikation & Medien,Nordamerika
-NDAQ,red,stark,2026-12-19,"Nasdaq, Inc.",USA,,Finanzen,Nordamerika
 UNA.AS,red,stark,2026-12-19,Unilever,Niederlande,,Konsum defensiv,Europa
-LNG,red,stark,2026-12-19,Cheniere,USA,B2 Öl & Gas,Energie,Nordamerika
+LNG,red,stark,2026-12-19,Cheniere Energy,USA,B2 Öl & Gas,Energie,Nordamerika
 ICICIBANK.NS,red,stark,2026-12-19,ICICI Bank,Indien,,Finanzen,Asien-Pazifik
 G,red,stark,2026-12-19,Genpact,USA,,Industrie & Defense,Nordamerika
 ULVR.L,red,stark,2026-12-19,Unilever,UK,,Konsum defensiv,Europa
+IGV,green,normal,2026-12-19,Software-ETF,USA,ETF,ETFs & Indizes,Nordamerika
 AZN.ST,red,stark,2026-12-19,AstraZeneca,Schweden,,Gesundheit,Europa
 ICE,red,stark,2026-12-19,Intercontinental Exchange,USA,E2 Börsen & Payments,Finanzen,Nordamerika
 CCEP.L,red,stark,2026-12-19,Coca-Cola Europacific Partners,UK,,Konsum defensiv,Europa
-LIVN,red,stark,2026-12-19,LivaNova,USA,,Gesundheit,Nordamerika
+NDAQ,red,stark,2026-12-19,"Nasdaq, Inc.",USA,,Finanzen,Nordamerika
 VRSN,red,stark,2026-12-19,Verisign,USA,,Technologie,Nordamerika
-SNPS,green,normal,2026-12-19,Synopsys,USA,A1 EDA,Technologie,Nordamerika
-AMZN,green,normal,2026-12-19,Amazon,USA,A3 Mega-Cap,Konsum zyklisch,Nordamerika
 GM,green,normal,2026-12-19,General Motors,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
+AMZN,green,normal,2026-12-19,Amazon,USA,A3 Mega-Cap,Konsum zyklisch,Nordamerika
+LIVN,red,stark,2026-12-19,LivaNova,USA,,Gesundheit,Nordamerika
 PUIG.MC,red,stark,2026-12-19,Puig,Spanien,,Konsum defensiv,Europa
 DIS,red,stark,2026-12-19,Walt Disney Company (The),USA,A6 Internet,Kommunikation & Medien,Nordamerika
-SKA-B.ST,red,stark,2026-12-19,Skanska B,Schweden,,Industrie & Defense,Europa
+WN.TO,red,stark,2026-12-19,George Weston Limited,Kanada,,Konsum defensiv,Nordamerika
 SN,red,stark,2026-12-19,SharkNinja,USA,,Konsum zyklisch,Nordamerika
 LOG.MC,red,stark,2026-12-19,Logista,Spanien,,Industrie & Defense,Europa
 CRDA.L,red,stark,2026-12-19,Croda International,UK,,Rohstoffe & Materialien,Europa
-MSI,red,stark,2026-12-19,Motorola Solutions,USA,,Technologie,Nordamerika
+SKA-B.ST,red,stark,2026-12-19,Skanska B,Schweden,,Industrie & Defense,Europa
 BVI.PA,red,stark,2026-12-19,Bureau Veritas,Frankreich,,Industrie & Defense,Europa
+DGX,red,stark,2026-12-19,Quest Diagnostics,USA,,Gesundheit,Nordamerika
 SAIC,red,stark,2026-12-19,Science Applications Intl Corp,USA,,Industrie & Defense,Nordamerika
 LONN.SW,red,stark,2026-12-19,Lonza Group AG,Schweiz,,Gesundheit,Europa
 REGN,red,stark,2026-12-19,Regeneron Pharmaceuticals,USA,F2 Biotech,Gesundheit,Nordamerika
-DGE.L,red,stark,2026-12-19,Diageo,UK,,Konsum defensiv,Europa
 ERF.PA,red,stark,2026-12-19,Eurofins Scientific,Frankreich,,Gesundheit,Europa
-DGX,red,stark,2026-12-19,Quest Diagnostics,USA,,Gesundheit,Nordamerika
-AWK,red,stark,2026-12-19,American Water Works,USA,,Versorger,Nordamerika
-BA,red,normal,2026-12-19,Boeing,USA,D2 Aerospace,Industrie & Defense,Nordamerika
+MSI,red,stark,2026-12-19,Motorola Solutions,USA,,Technologie,Nordamerika
+DGE.L,red,stark,2026-12-19,Diageo,UK,,Konsum defensiv,Europa
+HPE,green,normal,2026-12-26,Hewlett Packard Enterprise,USA,A2 AI-Infra,Technologie,Nordamerika
+SNOW,green,normal,2026-12-26,Snowflake,USA,A4 Software,Technologie,Nordamerika
+VLO,green,normal,2026-12-26,Valero Energy,USA,B2 Öl & Gas,Energie,Nordamerika
+MAERSK-B.CO,green,normal,2026-12-26,Maersk,Dänemark,D4 Transport,Industrie & Defense,Europa
+O,green,normal,2026-12-26,Realty Income,USA,H1 REITs,Immobilien,Nordamerika
+PEP,green,normal,2026-12-26,PepsiCo,USA,G2 Staples,Konsum defensiv,Nordamerika
+TXN,green,normal,2026-12-26,Texas Instruments,USA,A1 Analog,Technologie,Nordamerika
+DELL,green,normal,2026-12-26,Dell Technologies,USA,A2 AI-Infra,Technologie,Nordamerika
+RAA.DE,green,normal,2026-12-26,Rational,Deutschland,L2 Nebenwerte DE,Industrie & Defense,Europa
+ISRG,green,normal,2026-12-26,Intuitive Surgical,USA,F3 Medtech,Gesundheit,Nordamerika
+^GDAXI,green,normal,2026-12-26,DAX,Global,Kompass,ETFs & Indizes,Global
+SIE.DE,green,normal,2026-12-26,Siemens,Deutschland,D3 Maschinenbau,Industrie & Defense,Europa
+UBSG.SW,green,normal,2026-12-26,UBS Group AG,Schweiz,E1 Banken,Finanzen,Europa
+ADI,green,normal,2026-12-26,Analog Devices,USA,A1 Analog,Technologie,Nordamerika
+^ATX,green,normal,2026-12-26,ATX,Global,Kompass,ETFs & Indizes,Global
+ADYEN.AS,green,normal,2026-12-26,Adyen,Niederlande,E4 Fintech,Finanzen,Europa
+SMCI,green,normal,2026-12-26,Supermicro,USA,A2 AI-Infra,Technologie,Nordamerika
+MP,green,normal,2026-12-26,MP Materials,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
+GLEN.L,green,normal,2026-12-26,Glencore,UK,C2 Industriemetalle,Rohstoffe & Materialien,Europa
+XYL,green,normal,2026-12-26,Xylem Inc.,USA,D6 Abfall & Wasser,Industrie & Defense,Nordamerika
+SAN.MC,green,normal,2026-12-26,Santander,Spanien,E1 Banken,Finanzen,Europa
+^GSPC,green,normal,2026-12-26,S&P 500,Global,Kompass,ETFs & Indizes,Global
+ISP.MI,green,normal,2026-12-26,Intesa Sanpaolo,Italien,E1 Banken,Finanzen,Europa
+RACE,green,normal,2026-12-26,Ferrari,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
+TSM,green,normal,2026-12-26,TSMC,USA,A1 Foundry,Technologie,Nordamerika
+QCOM,green,normal,2026-12-26,Qualcomm,USA,A1 Fabless,Technologie,Nordamerika
+FNV,green,normal,2026-12-26,Franco-Nevada,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika
+ENG.MC,red,stark,2026-12-26,Enagás,Spanien,,Energie,Europa
+TSLA,green,normal,2026-12-26,"Tesla, Inc.",USA,A7 Robotik,Konsum zyklisch,Nordamerika
+STLD,green,normal,2026-12-26,Steel Dynamics,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
+CMG,red,normal,2026-12-26,Chipotle Mexican Grill,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
+INDA,red,normal,2026-12-26,Indien-ETF,USA,K2 EM,ETFs & Indizes,Nordamerika
+ELAN,red,stark,2026-12-26,Elanco,USA,,Gesundheit,Nordamerika
+HCLTECH.NS,red,stark,2026-12-26,HCLTech,Indien,,Technologie,Asien-Pazifik
+AXISBANK.NS,red,stark,2026-12-26,Axis Bank,Indien,,Finanzen,Asien-Pazifik
+SY1.DE,red,stark,2026-12-26,Symrise,Deutschland,,Rohstoffe & Materialien,Europa
+TECHM.NS,red,stark,2026-12-26,Tech Mahindra,Indien,,Technologie,Asien-Pazifik
+CPG.L,red,stark,2026-12-26,Compass Group,UK,,Konsum zyklisch,Europa
+RED.MC,red,stark,2026-12-26,Redeia Corporación,Spanien,,Energie,Europa
+SAN.PA,red,stark,2026-12-26,Sanofi,Frankreich,,Gesundheit,Europa
+REL.L,red,stark,2026-12-26,RELX,UK,,Technologie,Europa
+NTGY.MC,red,stark,2026-12-26,Naturgy,Spanien,,Energie,Europa
+CPR.MI,red,stark,2026-12-26,Campari,Italien,,Konsum defensiv,Europa
+CTEC.L,red,stark,2026-12-26,Convatec,UK,,Gesundheit,Europa
+BIIB,red,stark,2026-12-26,Biogen,USA,,Gesundheit,Nordamerika
+SHL.DE,green,normal,2026-12-26,Siemens Healthineers,Deutschland,F3 Medtech,Gesundheit,Europa
+HCA,green,normal,2026-12-26,HCA Healthcare,USA,F4 Krankenversicherer,Gesundheit,Nordamerika
+ALV.DE,green,normal,2026-12-26,Allianz,Deutschland,E3 Versicherer,Finanzen,Europa
+ITX.MC,green,normal,2026-12-26,Inditex,Spanien,G1 Konsum zyklisch,Konsum zyklisch,Europa
+LMT,green,normal,2026-12-26,Lockheed Martin,USA,D1 Defense,Industrie & Defense,Nordamerika
+UPS,green,normal,2026-12-26,United Parcel Service,USA,D4 Transport,Industrie & Defense,Nordamerika
+NOC,green,normal,2026-12-26,Northrop Grumman,USA,D1 Defense,Industrie & Defense,Nordamerika
+NTDOY,green,normal,2026-12-26,Nintendo,USA,A6 Gaming,Kommunikation & Medien,Nordamerika
+NUE,green,normal,2026-12-26,Nucor,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
+EMR,green,normal,2026-12-26,Emerson Electric,USA,D3 Maschinenbau,Industrie & Defense,Nordamerika
+K.TO,green,stark,2026-12-26,Kinross Gold Corporation,Kanada,,Rohstoffe & Materialien,Nordamerika
+FLG,green,stark,2026-12-26,Flagstar Bank,USA,,Finanzen,Nordamerika
+MELI,green,stark,2026-12-26,MercadoLibre,USA,K1 China Tech,Konsum zyklisch,Nordamerika
+MDB,green,stark,2026-12-26,MongoDB,USA,A4 Software,Technologie,Nordamerika
+DAR,green,stark,2026-12-26,Darling Ingredients,USA,,Konsum defensiv,Nordamerika
+NVDA,green,stark,2026-12-26,Nvidia,USA,A1 Fabless,Technologie,Nordamerika
+MBG.DE,green,stark,2026-12-26,Mercedes-Benz Group,Deutschland,G1 Konsum zyklisch,Konsum zyklisch,Europa
+035420.KS,green,stark,2026-12-26,Naver,Korea,,Kommunikation & Medien,Asien-Pazifik
+COIN,green,stark,2026-12-26,Coinbase,USA,I2 Krypto-Aktien,Finanzen,Nordamerika
+BA,green,stark,2026-12-26,Boeing,USA,D2 Aerospace,Industrie & Defense,Nordamerika
+SOFI,green,stark,2026-12-26,SoFi,USA,E4 Fintech,Finanzen,Nordamerika
+BG,green,stark,2026-12-26,Bunge Global,USA,,Konsum defensiv,Nordamerika
+0868.HK,green,stark,2026-12-26,Xinyi Glass,Hongkong,,Rohstoffe & Materialien,Asien-Pazifik
+MS,green,stark,2026-12-26,Morgan Stanley,USA,E1 Banken,Finanzen,Nordamerika
+0688.HK,green,stark,2026-12-26,China Overseas Land & Investment Limited,Hongkong,,Immobilien,Asien-Pazifik
+CMC,green,stark,2026-12-26,Commercial Metals,USA,,Rohstoffe & Materialien,Nordamerika
+CTVA,green,stark,2026-12-26,Corteva,USA,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika
+2317.TW,green,stark,2026-12-26,Hon Hai (Foxconn),Taiwan,,Technologie,Asien-Pazifik
+WCH.DE,green,stark,2026-12-26,Wacker Chemie,Deutschland,,Rohstoffe & Materialien,Europa
+HG=F,green,stark,2026-12-26,Kupfer,Global,C2 Industriemetalle,Rohstoffe & Materialien,Global
+C,green,stark,2026-12-26,Citigroup,USA,E1 Banken,Finanzen,Nordamerika
+INGR,green,stark,2026-12-26,Ingredion,USA,,Konsum defensiv,Nordamerika
+LEA,green,stark,2026-12-26,Lear,USA,,Konsum zyklisch,Nordamerika
+FIS,green,stark,2026-12-26,Fidelity National Information Services,USA,,Finanzen,Nordamerika
+HLE.DE,green,stark,2026-12-26,Hella,Deutschland,,Konsum zyklisch,Europa
+WAL,green,stark,2026-12-26,Western Alliance Bancorporation,USA,,Finanzen,Nordamerika
+HWC,green,stark,2026-12-26,Hancock Whitney,USA,,Finanzen,Nordamerika
+CDNS,red,normal,2026-12-26,Cadence Design Systems,USA,A1 EDA,Technologie,Nordamerika
+WIE.VI,green,stark,2026-12-26,Wienerberger,Österreich,,Rohstoffe & Materialien,Europa
+ETN,green,stark,2026-12-26,Eaton Corporation,USA,A2 AI-Infra,Industrie & Defense,Nordamerika
+HSBA.L,green,stark,2026-12-26,HSBC,UK,,Finanzen,Europa
+LXS.DE,green,stark,2026-12-26,Lanxess,Deutschland,,Rohstoffe & Materialien,Europa
+BARC.L,green,stark,2026-12-26,Barclays,UK,,Finanzen,Europa
+ALLY,green,stark,2026-12-26,Ally Financial,USA,,Finanzen,Nordamerika
+INVP.L,green,stark,2026-12-26,Investec,UK,,Finanzen,Europa
+BAC,green,stark,2026-12-26,Bank of America,USA,E1 Banken,Finanzen,Nordamerika
+HAL,green,stark,2026-12-26,Halliburton,USA,B2 Öl & Gas,Energie,Nordamerika
+CBK.DE,green,stark,2026-12-26,Commerzbank,Deutschland,,Finanzen,Europa
+BPE.MI,green,stark,2026-12-26,BPER Banca,Italien,,Finanzen,Europa
+FICO,green,stark,2026-12-26,Fair Isaac,USA,,Technologie,Nordamerika
+VMI,green,stark,2026-12-26,Valmont Industries,USA,,Industrie & Defense,Nordamerika
+FTI,green,stark,2026-12-26,TechnipFMC,USA,,Energie,Nordamerika
+SCCO,green,stark,2026-12-26,Southern Copper,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
+JUN3.DE,green,stark,2026-12-26,Jungheinrich,Deutschland,,Industrie & Defense,Europa
+FMG.AX,green,stark,2026-12-26,Fortescue,Australien,,Rohstoffe & Materialien,Asien-Pazifik
+BGN.MI,green,stark,2026-12-26,Banca Generali,Italien,,Finanzen,Europa
+FCX,green,stark,2026-12-26,Freeport-McMoRan,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
+EEM,green,stark,2026-12-26,EM-ETF,USA,K2 EM,ETFs & Indizes,Nordamerika
+ST,green,stark,2026-12-26,Sensata Technologies,USA,,Industrie & Defense,Nordamerika
+APTV,green,stark,2026-12-26,Aptiv,USA,,Konsum zyklisch,Nordamerika
+CDP,green,stark,2026-12-26,COPT Defense Properties,USA,,Immobilien,Nordamerika
+GLPI,green,stark,2026-12-26,Gaming and Leisure Properties,USA,,Immobilien,Nordamerika
+MAP.MC,green,stark,2026-12-26,Mapfre,Spanien,,Finanzen,Europa
+005930.KS,green,stark,2026-12-26,Samsung Electronics,Korea,,Technologie,Asien-Pazifik
+SLF.TO,green,stark,2026-12-26,Sun Life Financial Inc.,Kanada,,Finanzen,Nordamerika
+LLOY.L,green,stark,2026-12-26,Lloyds Banking Group,UK,,Finanzen,Europa
+UNM,green,stark,2026-12-26,Unum,USA,,Finanzen,Nordamerika
+JEF,green,stark,2026-12-26,Jefferies,USA,,Finanzen,Nordamerika
+NEL.OL,red,normal,2026-12-26,Nel,Norwegen,B3 Renewables,Energie,Europa
