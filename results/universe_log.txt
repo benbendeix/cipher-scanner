@@ -44,10 +44,10 @@ Industrie & Defense        291
 Finanzen                   278
 Technologie                217
 Konsum zyklisch            202
-Gesundheit                 145
+Gesundheit                 146
 Rohstoffe & Materialien    130
 Energie                     87
-Immobilien                  85
+Immobilien                  84
 Versorger                   84
 Konsum defensiv             83
 Kommunikation & Medien      76

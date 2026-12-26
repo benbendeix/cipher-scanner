@@ -12,7 +12,6 @@ APD,Air Products,USA,S&P 500,,Rohstoffe & Materialien,Nordamerika
 ABNB,Airbnb,USA,S&P 500,A6 Internet,Kommunikation & Medien,Nordamerika
 AKAM,Akamai Technologies,USA,S&P 500,,Technologie,Nordamerika
 ALB,Albemarle Corporation,USA,S&P 500,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
-ARE,Alexandria Real Estate Equities,USA,S&P 500,,Immobilien,Nordamerika
 ALGN,Align Technology,USA,S&P 500,,Gesundheit,Nordamerika
 ALLE,Allegion,USA,S&P 500,,Industrie & Defense,Nordamerika
 LNT,Alliant Energy,USA,S&P 500,,Versorger,Nordamerika
@@ -96,6 +95,7 @@ CF,CF Industries,USA,S&P 500,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordameri
 CRL,Charles River Laboratories,USA,S&P 500,,Gesundheit,Nordamerika
 SCHW,Charles Schwab Corporation,USA,S&P 500,E2 Börsen & Payments,Finanzen,Nordamerika
 CHTR,Charter Communications,USA,S&P 500,,Kommunikation & Medien,Nordamerika
+LNG,Cheniere Energy,USA,S&P 500,B2 Öl & Gas,Energie,Nordamerika
 CVX,Chevron Corporation,USA,S&P 500,B2 Öl & Gas,Energie,Nordamerika
 CMG,Chipotle Mexican Grill,USA,S&P 500,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika
 CB,Chubb Limited,USA,S&P 500,,Finanzen,Nordamerika
@@ -319,7 +319,6 @@ MPWR,Monolithic Power Systems,USA,S&P 500,,Technologie,Nordamerika
 MNST,Monster Beverage,USA,S&P 500,,Konsum defensiv,Nordamerika
 MCO,Moody's Corporation,USA,S&P 500,,Finanzen,Nordamerika
 MS,Morgan Stanley,USA,S&P 500,E1 Banken,Finanzen,Nordamerika
-MOS,Mosaic Company (The),USA,S&P 500,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika
 MSI,Motorola Solutions,USA,S&P 500,,Technologie,Nordamerika
 MSCI,MSCI,USA,S&P 500,,Finanzen,Nordamerika
 NDAQ,"Nasdaq, Inc.",USA,S&P 500,,Finanzen,Nordamerika
@@ -393,6 +392,7 @@ RVTY,Revvity,USA,S&P 500,,Gesundheit,Nordamerika
 HOOD,Robinhood Markets,USA,S&P 500,E2 Börsen & Payments,Finanzen,Nordamerika
 RKT,Rocket Companies,USA,S&P 500,,Finanzen,Nordamerika
 ROK,Rockwell Automation,USA,S&P 500,D3 Maschinenbau,Industrie & Defense,Nordamerika
+ROIV,Roivant Sciences,USA,S&P 500,,Gesundheit,Nordamerika
 ROL,"Rollins, Inc.",USA,S&P 500,,Industrie & Defense,Nordamerika
 ROP,Roper Technologies,USA,S&P 500,,Technologie,Nordamerika
 ROST,Ross Stores,USA,S&P 500,,Konsum zyklisch,Nordamerika
@@ -722,6 +722,7 @@ LOPE,Grand Canyon Education,USA,S&P 400,,Konsum zyklisch,Nordamerika
 LPX,Louisiana-Pacific,USA,S&P 400,,Industrie & Defense,Nordamerika
 LSCC,Lattice Semiconductor,USA,S&P 400,,Technologie,Nordamerika
 LSTR,Landstar System,USA,S&P 400,,Industrie & Defense,Nordamerika
+LTH,"Life Time, Inc.",USA,S&P 400,,Konsum zyklisch,Nordamerika
 M,Macy's,USA,S&P 400,,Konsum zyklisch,Nordamerika
 MANH,Manhattan Associates,USA,S&P 400,,Technologie,Nordamerika
 MAT,Mattel,USA,S&P 400,,Konsum zyklisch,Nordamerika
@@ -806,7 +807,6 @@ RIG,Transocean,USA,S&P 400,,Energie,Nordamerika
 RLI,RLI Corp.,USA,S&P 400,,Finanzen,Nordamerika
 RMBS,Rambus,USA,S&P 400,,Technologie,Nordamerika
 RNR,RenaissanceRe,USA,S&P 400,,Finanzen,Nordamerika
-ROIV,Roivant Sciences,USA,S&P 400,,Gesundheit,Nordamerika
 RPM,RPM International,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
 RRC,Range Resources,USA,S&P 400,,Energie,Nordamerika
 RRX,Regal Rexnord,USA,S&P 400,,Industrie & Defense,Nordamerika
@@ -847,6 +847,7 @@ SUI,Sun Communities,USA,S&P 400,,Immobilien,Nordamerika
 SWX,Southwest Gas Corp,USA,S&P 400,,Versorger,Nordamerika
 SYNA,Synaptics,USA,S&P 400,,Technologie,Nordamerika
 TEX,Terex,USA,S&P 400,,Industrie & Defense,Nordamerika
+TGTX,TG Therapeutics,USA,S&P 400,,Gesundheit,Nordamerika
 THC,Tenet Health,USA,S&P 400,,Gesundheit,Nordamerika
 THG,Hanover Insurance,USA,S&P 400,,Finanzen,Nordamerika
 THO,Thor Industries,USA,S&P 400,,Konsum zyklisch,Nordamerika
@@ -887,7 +888,6 @@ WCC,WESCO International,USA,S&P 400,,Industrie & Defense,Nordamerika
 WEX,WEX Inc.,USA,S&P 400,,Finanzen,Nordamerika
 WFRD,Weatherford International,USA,S&P 400,,Energie,Nordamerika
 WH,Wyndham Hotels & Resorts,USA,S&P 400,,Konsum zyklisch,Nordamerika
-WHR,Whirlpool Corporation,USA,S&P 400,,Konsum zyklisch,Nordamerika
 WING,Wingstop,USA,S&P 400,,Konsum zyklisch,Nordamerika
 WLK,Westlake Corporation,USA,S&P 400,,Rohstoffe & Materialien,Nordamerika
 WMG,Warner Music Group,USA,S&P 400,,Kommunikation & Medien,Nordamerika
@@ -1619,7 +1619,6 @@ NXE,NexGen,USA,Marktlandkarte,B1 Uran,Versorger,Nordamerika
 SHEL,Shell,USA,Marktlandkarte,B2 Öl & Gas,Energie,Nordamerika
 TTE,TotalEnergies,USA,Marktlandkarte,B2 Öl & Gas,Energie,Nordamerika
 BP,BP,USA,Marktlandkarte,B2 Öl & Gas,Energie,Nordamerika
-LNG,Cheniere,USA,Marktlandkarte,B2 Öl & Gas,Energie,Nordamerika
 ENPH,Enphase,USA,Marktlandkarte,B3 Renewables,Energie,Nordamerika
 SEDG,SolarEdge,USA,Marktlandkarte,B3 Renewables,Energie,Nordamerika
 VWS.CO,Vestas,Dänemark,Marktlandkarte,B3 Renewables,Energie,Europa
@@ -1646,6 +1645,7 @@ RIO,Rio Tinto,USA,Marktlandkarte,C2 Industriemetalle,Rohstoffe & Materialien,Nor
 VALE,Vale,USA,Marktlandkarte,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
 SQM,SQM,USA,Marktlandkarte,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika
 NTR,Nutrien,USA,Marktlandkarte,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika
+MOS,Mosaic,USA,Marktlandkarte,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika
 R3NK.DE,Renk,Deutschland,Marktlandkarte,D1 Defense,Industrie & Defense,Europa
 DRS,Leonardo DRS,USA,Marktlandkarte,D1 Defense,Industrie & Defense,Nordamerika
 RKLB,Rocket Lab,USA,Marktlandkarte,D2 Space,Industrie & Defense,Nordamerika
