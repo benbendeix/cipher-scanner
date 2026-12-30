@@ -1,0 +1,77 @@
+ticker,name,region,cluster,sector,continent,dot,strength,wt1,wt2,date,close,chg_pct,vol_ratio,vs_52hi_pct,above_ma50,above_ma200,weekly_dot,weekly_strength,weekly_date,passt_zu_weekly
+RKT.L,Reckitt,UK,,Konsum defensiv,Europa,green,stark,-78.5,-81.09,2026-12-29,5090.0,-0.3,0.6,-13.1,False,False,red,stark,2026-12-12,False
+1928.HK,Sands China,Hongkong,,Konsum zyklisch,Asien-Pazifik,green,stark,-59.15,-61.47,2026-12-29,9.66,2.9,0.4,-18.4,False,False,green,stark,2026-12-12,True
+^VIX,VIX,Global,Kompass,ETFs & Indizes,Global,green,stark,-54.38,-54.62,2026-12-29,15.55,0.8,,-61.2,False,False,red,stark,2026-12-05,False
+LOG.MC,Logista,Spanien,,Industrie & Defense,Europa,green,normal,-46.8,-48.84,2026-12-29,37.64,0.8,0.5,-9.7,False,True,red,stark,2026-12-19,False
+SAIC,Science Applications Intl Corp,USA,,Industrie & Defense,Nordamerika,green,normal,-28.76,-29.45,2026-12-29,150.13,0.3,0.5,-15.0,False,True,red,stark,2026-12-19,False
+CCEP.L,Coca-Cola Europacific Partners,UK,,Konsum defensiv,Europa,green,normal,-19.58,-22.03,2026-12-29,9125.0,0.2,0.3,-3.4,True,True,red,stark,2026-12-19,False
+6752.T,Panasonic,Japan,,Technologie,Asien-Pazifik,green,normal,-8.45,-17.38,2026-12-29,3000.0,2.7,0.6,-27.0,False,False,green,stark,2026-12-05,True
+KOTAKBANK.NS,Kotak Mahindra Bank,Indien,,Finanzen,Asien-Pazifik,green,normal,-9.47,-11.52,2026-12-29,516.0,-0.1,0.6,-3.9,True,True,red,stark,2026-12-05,False
+ASM.AS,ASM International,Niederlande,,Technologie,Europa,green,normal,-7.37,-10.16,2026-12-29,624.2,-0.6,0.7,-22.1,False,False,green,stark,2026-12-19,True
+6146.T,Disco,Japan,,Technologie,Asien-Pazifik,green,normal,15.87,7.94,2026-12-29,46660.0,2.0,0.7,-16.7,True,False,green,stark,2026-12-05,True
+ARQQ,Arqit,USA,A5 Quantum,Technologie,Nordamerika,green,normal,20.59,15.97,2026-12-29,19.28,6.1,0.6,-35.8,True,True,green,normal,2026-12-05,True
+FLEX,Flex Ltd.,USA,,Technologie,Nordamerika,green,normal,44.28,43.7,2026-12-29,87.39,2.4,1.1,-11.4,True,False,green,stark,2026-12-05,True
+051910.KS,LG Chem,Korea,,Rohstoffe & Materialien,Asien-Pazifik,green,normal,54.28,50.7,2026-12-29,279500.0,4.3,0.8,-0.4,True,False,green,stark,2026-12-05,True
+034020.KS,Doosan Enerbility,Korea,,Industrie & Defense,Asien-Pazifik,green,normal,60.73,60.61,2026-12-29,55900.0,4.9,0.6,-16.1,True,False,green,stark,2026-12-05,True
+AMT,American Tower,USA,H1 REITs,Immobilien,Nordamerika,red,stark,68.43,72.98,2026-12-29,200.89,-1.7,0.6,-2.2,True,True,green,normal,2026-12-12,False
+HCA,HCA Healthcare,USA,F4 Krankenversicherer,Gesundheit,Nordamerika,red,stark,66.72,67.21,2026-12-29,512.33,-0.3,0.7,-1.8,True,True,green,normal,2026-12-26,False
+ERF.PA,Eurofins Scientific,Frankreich,,Gesundheit,Europa,red,stark,63.44,64.34,2026-12-29,94.4,0.1,0.6,-0.5,True,True,red,stark,2026-12-19,True
+GKOS,Glaukos,USA,,Gesundheit,Nordamerika,red,stark,61.07,64.19,2026-12-29,275.97,-0.9,0.4,-2.0,True,True,red,stark,2026-12-12,True
+NFLX,Netflix,USA,A6 Internet,Kommunikation & Medien,Nordamerika,red,stark,57.83,62.13,2026-12-29,63.03,-2.4,0.8,-13.7,True,False,green,stark,2026-12-05,False
+HXL,Hexcel,USA,,Industrie & Defense,Nordamerika,red,stark,59.95,61.9,2026-12-29,81.51,1.1,1.3,-12.4,True,False,green,stark,2026-12-05,False
+GXI.DE,Gerresheimer,Deutschland,L2 Nebenwerte DE,Rohstoffe & Materialien,Europa,red,stark,59.78,59.93,2026-12-29,38.58,-1.2,0.3,-2.9,True,True,green,normal,2026-12-05,False
+NU,Nubank,USA,E4 Fintech,Finanzen,Nordamerika,red,stark,55.49,59.74,2026-12-29,13.02,-1.6,0.6,-15.5,True,False,green,normal,2026-12-19,False
+GM,General Motors,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika,red,stark,58.31,59.15,2026-12-29,90.62,-0.2,0.3,-3.3,True,True,green,normal,2026-12-19,False
+MOS,Mosaic,USA,C3 Agrar & Chemie,Rohstoffe & Materialien,Nordamerika,red,stark,55.76,57.88,2026-12-29,22.06,-1.3,0.3,-7.0,True,False,green,normal,2026-12-05,False
+AIR.PA,Airbus,Deutschland,D2 Aerospace,Industrie & Defense,Europa,red,stark,53.34,53.77,2026-12-29,208.95,-0.2,0.5,-1.8,True,True,green,normal,2026-12-05,False
+NVT,nVent Electric plc,USA,,Industrie & Defense,Nordamerika,red,normal,47.06,49.52,2026-12-29,119.76,-1.0,0.4,-18.4,True,False,green,stark,2026-12-05,False
+G24.DE,Scout24,Deutschland,L2 Nebenwerte DE,Kommunikation & Medien,Europa,red,normal,46.88,47.67,2026-12-29,90.25,-0.5,0.9,-3.6,True,True,green,normal,2026-12-12,False
+EXPO,"Exponent, Inc.",USA,,Industrie & Defense,Nordamerika,red,normal,40.59,46.23,2026-12-29,93.69,-0.6,0.7,-1.7,True,True,red,stark,2026-12-05,True
+JD,JD.com,USA,K1 China Tech,Konsum zyklisch,Nordamerika,red,normal,43.62,46.07,2026-12-29,26.68,-2.7,1.0,-9.0,True,False,green,normal,2026-12-12,False
+HPE,Hewlett Packard Enterprise,USA,A2 AI-Infra,Technologie,Nordamerika,red,normal,44.72,44.75,2026-12-29,49.1,-1.6,0.4,-21.1,True,True,green,normal,2026-12-26,False
+WMG,Warner Music Group,USA,,Kommunikation & Medien,Nordamerika,red,normal,43.37,44.55,2026-12-29,33.82,-0.7,0.5,-2.3,True,True,red,stark,2026-12-19,True
+EME,Emcor,USA,,Industrie & Defense,Nordamerika,red,normal,43.71,44.1,2026-12-29,688.13,-0.6,0.5,-6.7,True,False,green,stark,2026-12-05,False
+CCO.TO,Cameco Corporation,Kanada,,Energie,Nordamerika,red,normal,37.02,40.21,2026-12-29,95.6,-1.6,0.7,-19.6,False,False,green,stark,2026-12-05,False
+SMCI,Supermicro,USA,A2 AI-Infra,Technologie,Nordamerika,red,normal,38.11,38.71,2026-12-29,26.34,-1.5,0.5,-29.7,False,False,green,normal,2026-12-26,False
+DASH,DoorDash,USA,A6 Internet,Kommunikation & Medien,Nordamerika,red,normal,34.04,35.53,2026-12-29,174.42,-0.5,0.4,-12.4,True,False,green,normal,2026-12-05,False
+5108.T,Bridgestone,Japan,,Konsum zyklisch,Asien-Pazifik,red,normal,23.14,31.21,2026-12-29,4324.0,-2.2,0.8,-3.2,True,True,red,stark,2026-12-12,True
+HOOD,Robinhood Markets,USA,E2 Börsen & Payments,Finanzen,Nordamerika,red,normal,24.49,29.17,2026-12-29,72.07,-2.4,0.7,-31.0,False,False,green,normal,2026-12-12,False
+CPG.L,Compass Group,UK,,Konsum zyklisch,Europa,red,normal,28.36,28.86,2026-12-29,36.51,0.0,0.4,-2.1,True,True,red,stark,2026-12-26,True
+0700.HK,Tencent Holdings Limited,Hongkong,,Kommunikation & Medien,Asien-Pazifik,red,normal,23.4,26.52,2026-12-29,348.2,-1.0,0.7,-19.2,False,False,green,stark,2026-12-12,False
+WPM,Wheaton,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika,red,normal,25.18,25.67,2026-12-29,134.06,-1.5,0.6,-7.7,True,True,green,normal,2026-12-05,False
+TXNM,TXNM Energy,USA,,Versorger,Nordamerika,red,normal,20.25,25.49,2026-12-29,59.18,-0.1,0.9,-0.7,True,True,red,stark,2026-12-19,True
+ON,ON Semiconductor,USA,A1 Analog,Technologie,Nordamerika,red,normal,20.43,23.42,2026-12-29,67.55,-2.4,0.6,-14.8,False,False,green,normal,2026-12-05,False
+TCEHY,Tencent,USA,K1 China Tech,Kommunikation & Medien,Nordamerika,red,normal,14.39,22.43,2026-12-29,43.95,-2.2,0.6,-19.9,False,False,green,stark,2026-12-12,False
+GOOGL,Alphabet Inc. (Class A),USA,A3 Mega-Cap,Kommunikation & Medien,Nordamerika,red,normal,21.38,21.47,2026-12-29,285.55,-1.6,0.7,-18.9,False,False,green,stark,2026-12-05,False
+PINS,Pinterest,USA,A6 Internet,Kommunikation & Medien,Nordamerika,red,normal,12.12,18.58,2026-12-29,19.85,-3.2,0.5,-15.9,False,False,green,normal,2026-12-05,False
+RED.MC,Redeia Corporación,Spanien,,Energie,Europa,red,normal,15.09,16.68,2026-12-29,16.93,-0.3,0.4,-1.3,True,True,red,stark,2026-12-26,True
+FSLR,First Solar,USA,B3 Renewables,Energie,Nordamerika,red,normal,13.62,13.65,2026-12-29,149.6,-0.2,0.7,-30.4,False,False,green,stark,2026-12-19,False
+SMH,Semis-ETF,USA,ETF,ETFs & Indizes,Nordamerika,red,normal,10.75,12.65,2026-12-29,444.03,-1.7,0.5,-22.2,False,False,green,stark,2026-12-19,False
+RGLD,Royal Gold,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika,red,normal,4.06,8.54,2026-12-29,254.83,-1.3,0.6,-10.3,True,True,green,normal,2026-12-05,False
+ALB,Albemarle Corporation,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika,red,normal,6.56,8.18,2026-12-29,81.61,-1.2,0.9,-20.2,False,False,green,stark,2026-12-05,False
+BKNG,Booking Holdings,USA,G1 Konsum zyklisch,Konsum zyklisch,Nordamerika,red,normal,-2.04,8.14,2026-12-29,149.19,-1.6,0.5,-14.4,False,False,green,normal,2026-12-12,False
+SOFI,SoFi,USA,E4 Fintech,Finanzen,Nordamerika,red,normal,4.56,6.98,2026-12-29,12.78,-2.8,0.8,-28.0,False,False,green,stark,2026-12-26,False
+VRT,Vertiv,USA,A2 AI-Infra,Technologie,Nordamerika,red,normal,5.82,6.56,2026-12-29,183.45,-2.2,0.5,-28.0,False,False,green,stark,2026-12-05,False
+FCFS,FirstCash,USA,,Finanzen,Nordamerika,red,normal,-1.11,6.49,2026-12-29,173.47,-2.3,0.9,-20.8,False,False,green,stark,2026-12-05,False
+RIO,Rio Tinto,USA,C2 Industriemetalle,Rohstoffe & Materialien,Nordamerika,red,normal,4.49,4.54,2026-12-29,77.53,-0.6,0.8,-15.6,False,False,green,stark,2026-12-05,False
+JEF,Jefferies,USA,,Finanzen,Nordamerika,red,normal,4.34,4.48,2026-12-29,40.51,-1.6,0.6,-22.4,False,False,green,stark,2026-12-26,False
+TSM,TSMC,USA,A1 Foundry,Technologie,Nordamerika,red,normal,-1.58,1.03,2026-12-29,342.59,-1.6,0.6,-22.3,False,False,green,normal,2026-12-26,False
+005930.KS,Samsung Electronics,Korea,,Technologie,Asien-Pazifik,red,normal,-7.52,-5.82,2026-12-29,181100.0,1.3,0.8,-27.3,False,False,green,stark,2026-12-26,False
+OR.PA,L'Oréal,Frankreich,,Konsum defensiv,Europa,red,normal,-9.73,-6.66,2026-12-29,451.45,-1.1,0.5,-3.9,True,True,red,stark,2026-12-19,True
+WTRG,Essential Utilities,USA,,Versorger,Nordamerika,red,normal,-8.94,-8.91,2026-12-29,46.74,0.1,0.5,-3.7,True,True,red,stark,2026-12-19,True
+HG=F,Kupfer,Global,C2 Industriemetalle,Rohstoffe & Materialien,Global,red,normal,-14.69,-11.22,2026-12-29,5.38,-0.3,0.3,-19.0,False,False,green,stark,2026-12-26,False
+AEM,Agnico Eagle,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika,red,normal,-15.5,-12.18,2026-12-29,166.67,-1.9,1.0,-17.6,False,False,red,normal,2026-12-19,True
+COPX,Kupferminer-ETF,USA,ETF,ETFs & Indizes,Nordamerika,red,normal,-20.38,-14.76,2026-12-29,59.8,-1.5,1.3,-27.3,False,False,green,stark,2026-12-12,False
+CHYM,Chime Financial,USA,,Finanzen,Nordamerika,red,normal,-29.82,-17.23,2026-12-29,32.25,-4.2,0.7,-12.7,False,True,red,stark,2026-12-19,True
+STE,Steris,USA,,Gesundheit,Nordamerika,red,normal,-24.85,-22.15,2026-12-29,249.59,-0.6,0.4,-6.7,True,True,red,stark,2026-12-12,True
+GDX,Goldminer-ETF,USA,ETF,ETFs & Indizes,Nordamerika,red,normal,-28.52,-23.23,2026-12-29,75.25,-1.8,0.8,-18.2,False,False,red,normal,2026-12-19,True
+FCN,FTI Consulting,USA,,Industrie & Defense,Nordamerika,red,normal,-29.99,-26.79,2026-12-29,204.78,-1.5,0.8,-5.9,True,True,red,stark,2026-12-19,True
+TT,Trane Technologies,USA,,Industrie & Defense,Nordamerika,red,normal,-32.25,-28.71,2026-12-29,392.43,-0.3,0.6,-16.8,False,False,green,stark,2026-12-05,False
+PAAS,Pan American Silver,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika,red,normal,-38.14,-31.06,2026-12-29,32.69,-2.7,0.7,-28.6,False,False,green,stark,2026-12-05,False
+TTWO,Take-Two Interactive,USA,A6 Gaming,Kommunikation & Medien,Nordamerika,red,normal,-33.81,-32.24,2026-12-29,208.82,-0.7,0.4,-14.7,False,False,red,normal,2026-12-19,True
+HL,Hecla Mining,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika,red,normal,-36.62,-33.08,2026-12-29,11.31,-2.4,0.5,-28.9,False,False,green,stark,2026-12-05,False
+AG,First Majestic,USA,C1 Edelmetalle,Rohstoffe & Materialien,Nordamerika,red,normal,-42.38,-37.73,2026-12-29,10.9,-3.1,0.7,-34.1,False,False,green,stark,2026-12-05,False
+SI=F,Silber,Global,C1 Edelmetalle,Rohstoffe & Materialien,Global,red,normal,-45.45,-43.56,2026-12-29,41.13,-1.0,0.1,-28.7,False,False,green,stark,2026-12-05,False
+HEIA.AS,Heineken,Niederlande,,Konsum defensiv,Europa,red,normal,-47.65,-45.98,2026-12-29,81.62,-1.2,0.4,-7.8,False,True,red,stark,2026-12-19,True
+WMS,Advanced Drainage Systems,USA,,Industrie & Defense,Nordamerika,red,normal,-52.13,-51.01,2026-12-29,112.89,-1.3,0.6,-21.8,False,False,green,stark,2026-12-12,False
+ARWR,Arrowhead Pharmaceuticals,USA,,Gesundheit,Nordamerika,red,normal,-51.18,-51.07,2026-12-29,43.68,-1.0,0.7,-29.5,False,False,green,stark,2026-12-05,False
